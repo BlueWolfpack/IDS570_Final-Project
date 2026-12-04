@@ -11,17 +11,40 @@ The goal is to demonstrate that you understand how NLP methods approach meaning,
 
 ## Step 1 — Concept and Data Preparation:
 
-- Select a **conceptual keyword**
-- Extract all occurrences across your corpus
-- Define your unit of analysis (sentence, paragraph, or a window of ± 2 sentences around a key term, …)
+**conceptual keyword:** nitrogen
 
-Required:
-- total number of occurrences
-- distribution across documents
+**unit of analysis:** sentence
 
-**Written component:**
+### Methods
 
-What initial patterns do you observe?
+I had Claude expand abbreviations within abstracts. The rules for this was that an abbreviation could only be expanded if it was defined in earlier in **that** abstract. Meaning abbreviations were to be forgotten after every abstract. This means that if an abstract said "nitrogen (N)" and then used "N" later in the abstract, that use of "N" would be expanded to "nitrogen". I also had Claude remove the "(N)" as it would not add to this analysis.
+
+### Results
+
+**total number of occurrences:** 214 instances in 45 abstracts
+
+**distribution**
+| Instances of "nitrogen" in a single abstract | Number of abstracts |
+|---------------------------------------------:|--------------------:|
+| 0 | 43 |
+| 1 | 16 |
+| 2 | 0 |
+| 3 | 3 |
+| 4 | 6 |
+| 5 | 4 |
+| 6 | 3 |
+| 7 | 1 |
+| 8 | 4 |
+| 9 | 3 |
+| 10 | 2 |
+| 11 | 0 |
+| 12 | 1 |
+| 13 | 1 |
+| 14 | 0 |
+| 15 | 0 |
+| 16 | 1 |
+
+!(distribution across abstracts)[10-EDA/nitrogen_distribution.png]
 
 **top features of the DFM** (no stemming)
 | Rank | Feature | Frequency |
@@ -86,6 +109,18 @@ What initial patterns do you observe?
 
 ### Interpretation
 
+**What initial patterns do you observe?**
+
+*From Claude*
+
+Write the "initial patterns" paragraph. This is a required written component. Points your results already support:
+The distribution is skewed. 16 abstracts mention nitrogen once, and a handful mention it 10 or more times.
+The top co-occurring words point to two settings: forests and fungi ("ectomycorrhizal", "fungi", "trees") versus farms ("hairy_vetch", "rye"). That split sets up your ecological vs. management labels.
+"carbon" is the fourth most frequent word, so nitrogen is usually discussed alongside carbon.
+
+*From Claude*
+
+
 The keyword, nitrogen, is most commonly seen with "soil*". This is likely due to the fact that I selected a corpus that focused on plant research and plants get their nitrogen from the soil. It is also common to see nitrogen be used in the context of organisms, as seen by the fact that both lists contain microbi*, plant*, communiti*, and bacteri*, which is likely also due to the nature of the corpus and would not necessarily apply to other corpi (what's the plural of corpus?) that include nitrogen. Another usage of nitrogen is in relation to other chemical elements/compounds. Carbon is rated highly in both DFMs, as well as pH, N2O and nitrat*. 
 
 | Mentions of "nitrogen" | Number of abstracts |
@@ -104,4 +139,31 @@ The keyword, nitrogen, is most commonly seen with "soil*". This is likely due to
 | 13 | 1 |
 | 16 | 1 |
 | **Total** | **45/88 abstracts, 214 mentions** |
+
+
+## Step 2 — Named Entity Recognition (spaCy)
+
+For this section I will look into how "nitrogen" is researched in different location (focus on uptake, fertilizers, etc.). This will likely be highly related to the person doing the research, but researchers collaborate with others in different parts of the world and move so I think this is more interesting.
+
+### Required Outputs
+
+- frequency table of named entities (PERSON, GPE, ORG, etc.) 
+
+
+
+- examples showing co-occurrence between your concept and entities 
+
+
+
+### Interpretation
+
+- Is the concept associated with specific people, institutions, or places? If you were focusing on, for example, ORG, what specific ORG’s are helpful in understanding your concept? 
+
+
+
+- Do different entities correspond to different uses of the concept? 
+
+
+
+- What are the limitations of NER in your corpus? 
 

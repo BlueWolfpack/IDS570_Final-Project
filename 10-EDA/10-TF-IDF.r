@@ -23,6 +23,26 @@ sum(abstracts$n_nitrogen, na.rm = TRUE)
 sum(abstracts$n_nitrogen > 0, na.rm = TRUE)   # abstracts that mention nitrogen
 table(abstracts$n_nitrogen)                   # how many abstracts have 0, 1, 2, ... mentions
 
+
+
+p_dist <- ggplot(abstracts, aes(x = n_nitrogen)) +
+  geom_bar(fill = "steelblue") +
+  geom_text(stat = "count", aes(label = after_stat(count)), vjust = -0.4, size = 3) +
+  scale_x_continuous(breaks = 0:max(abstracts$n_nitrogen)) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.08))) +
+  labs(title = 'Mentions of "nitrogen" per abstract',
+       x = 'Number of mentions', y = "Number of abstracts") +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank())
+
+p_dist
+
+fig_dir <- "C:/Users/laura/Documents/IDS 570/IDS570_Final-Project/30-Figures"
+dir.create(fig_dir, showWarnings = FALSE)   # creates it only if it doesn't exist
+
+ggsave(file.path(fig_dir, "nitrogen_distribution.png"), p_dist,
+       width = 8, height = 5, dpi = 300)
+
 corp <- corpus(abstracts, text_field = "abstract")
 
 # Split sentences before cleaning
@@ -32,6 +52,21 @@ sents <- corpus_subset(sents,
                              as.character(sents),
                              ignore.case = TRUE,
                              perl = TRUE))
+
+# saving sentences to a dataframe/json
+sent_df <- data.frame(sent_id  = docnames(sents),
+                      doc_id   = docid(sents),
+                      title    = docvars(sents, "title"),
+                      sentence = as.character(sents))
+
+write_json(sent_df, "nitrogen_sentences.json",
+           pretty = TRUE,        # indented, readable on GitHub
+           auto_unbox = TRUE)    # "sentence": "..." instead of "sentence": ["..."]
+
+# Check that it reads back the same
+check <- fromJSON("nitrogen_sentences.json")
+nrow(check) == nrow(sent_df)
+
 # tokenized/cleaned (for TF-IDF only)
 toks <- tokens(sents,
                remove_punct = TRUE,   
@@ -108,8 +143,10 @@ p2 <- plot_top(stem_top_feats, "Top 25 features (stemmed)")
 
 p1 + p2   # side by side
 
-ggsave("top_features.png", p1 + p2, width = 11, height = 6, dpi = 300)
+ggsave(file.path(fig_dir, "top_features_unstemmed.png"), p1, width = 7, height = 6, dpi = 300)
+ggsave(file.path(fig_dir, "top_features_stemmed.png"),   p2, width = 7, height = 6, dpi = 300)
+ggsave(file.path(fig_dir, "top_features.png"), p1 + p2, width = 11, height = 6, dpi = 300)
 
 # save Both side by side in one image
 combined <- patchwork::wrap_plots(p1, p2)
-ggsave("C:/Users/laura/Documents/IDS 570/IDS570_Final-Project/30-Figures/10-top_features_both.png", combined, width = 12, height = 6, dpi = 300)
+ggsave(file.path(fig_dir, "10-top_features_both.png"), combined, width = 12, height = 6, dpi = 300)
