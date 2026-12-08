@@ -1,0 +1,500 @@
+\documentclass[11pt]{article}
+
+% ---------------------------------------------------------------------------
+% Packages
+% ---------------------------------------------------------------------------
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage[round]{natbib}
+\usepackage[colorlinks=true, linkcolor=blue!60!black, citecolor=blue!60!black, urlcolor=blue!60!black]{hyperref}
+
+% Upload the whole 30-Outputs/10-Figures folder to Overleaf as "10-Figures"
+\graphicspath{{10-Figures/}}
+
+% Red reminders that show in the PDF. Delete \todo{...} as you write.
+% To hide them all at once, change the line below to: \newcommand{\todo}[1]{}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\newcommand{\term}[1]{\textit{#1}}   % for the concept word in running text
+
+\title{What Does ``Nitrogen'' Mean? Contextual Meaning of a Key Term\\in Soil Microbial Ecology Abstracts}
+\author{Your Name\\IDS 570: Text as Data}  % TODO: your name
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+% ===========================================================================
+\begin{abstract}
+\todo{Write last, 150--200 words. One sentence each: corpus and concept; the two
+meanings tested; methods (frequency/TF-IDF, spaCy NER, BERT embeddings and masked
+language modeling, logistic regression on weak cue-word labels); main results (context
+alone classifies the two uses at 0.77 accuracy vs.\ 0.50 baseline; meaning tracks the
+study system, forest/fungal vs.\ farm/crop; a third ``measured variable'' use appears);
+main limitation (weak labels, small corpus).}
+\end{abstract}
+
+% ===========================================================================
+\section{Introduction}
+\label{sec:intro}
+
+\todo{About 0.5 page. Points to make, in order:}
+\begin{itemize}
+  \item The concept: \term{nitrogen} in soil microbial ecology research.
+  \item Two meanings tested: \emph{ecological} (nitrogen as part of natural processes:
+        cycling, fixation, nutrient availability, microbial transformation) vs.\
+        \emph{management} (nitrogen as something people add, lose or manage:
+        fertilizer, leaching, surplus, use efficiency).
+  \item Why it matters: the same term carries different framings in ecology and
+        agronomy, which affects literature search, cross-study comparison and text mining.
+  \item Research question \todo{state it in one sentence}.
+  \item Preview: meaning tracks the study system, and a third use (nitrogen as a
+        measured variable) emerges that the two-way scheme misses.
+\end{itemize}
+
+% ===========================================================================
+\section{Related work}
+\label{sec:litreview}
+
+\todo{About 1.5 pages. Every entry in references.bib was written from memory:
+check each one (authors, year, venue, pages) before submitting, and add your own.}
+
+\subsection{Distributional and contextual meaning}
+\todo{Distributional hypothesis \citep{harris1954,firth1957}; static vs.\ contextual
+embeddings; BERT \citep{devlin2019}; how contextual representations vary by context
+\citep{ethayarajh2019}; sentence embeddings \citep{reimers2019,wang2020minilm}.}
+
+\subsection{Domain language models}
+\todo{SciBERT \citep{beltagy2019}: vocabulary and pretraining on scientific text;
+relevance to soil-science terms (cf.\ the masked language modeling results).}
+
+\subsection{Weak supervision and leakage}
+\todo{Keyword and rule-based labels as weak or distant supervision
+\citep{mintz2009,ratner2017}; label noise; leakage when label-defining features stay in
+the model \citep{kaufman2012}. Regularized logistic regression: ridge
+\citep{hoerl1970}, lasso \citep{tibshirani1996}, glmnet \citep{friedman2010}.}
+
+\subsection{Nitrogen in ecology and agronomy}
+\todo{Microbial nitrogen cycle \citep{kuypers2018} vs.\ human alteration and management
+of nitrogen \citep{galloway2008}; why the two literatures frame nitrogen differently.}
+
+% ===========================================================================
+\section{Data and preprocessing}
+\label{sec:data}
+
+\todo{Describe how the 88 abstracts were collected (which labs/topics, how chosen) and
+what each record contains.}
+
+\paragraph{Cleaning.}
+Ambiguous Unicode characters were replaced with their ASCII equivalents. Abbreviations
+were expanded only where the abstract itself defines them (titles included), and the
+parenthetical definitions were removed; undefined abbreviations were left as written.
+Mentions were matched with \verb|\bnitrogen(?!ase)| so that \emph{nitrogenase} is
+excluded.
+
+\begin{table}[htbp]
+\centering
+\caption{The concept in the corpus.}
+\label{tab:counts}
+\begin{tabular}{lr}
+\toprule
+Measure & Value \\
+\midrule
+Abstracts in corpus & 88 \\
+Abstracts mentioning \term{nitrogen} & 45 \\
+Mentions of \term{nitrogen} & 214 \\
+Sentences containing \term{nitrogen} & 166 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Tokenization} (quanteda \citep{benoit2018}; shared by Steps 1 and 4). Punctuation, numbers,
+symbols and URLs removed; hyphens kept (\emph{nitrogen-cycling} stays one token);
+lowercased; \emph{hairy vetch} compounded; stopwords removed except \emph{no, not, nor},
+with \emph{however} and \emph{may} added (no instance of \emph{may} as the month).
+
+\paragraph{Weak labels.} Each sentence was labeled from two cue-word lists
+(Appendix~\ref{app:cues}): \emph{ecological} or \emph{management} if it contains cues from
+only one list, \emph{mixed} if both, \emph{none} if neither.
+\todo{Explain the two label versions: Step 1 matches cues on quanteda tokens
+(67 ecological / 37 management / 62 unlabeled); Steps 3--4 match on raw text with a
+regex that also catches hyphenated forms (67 / 35 / 31 mixed / 33 none). Steps 3--4 use
+the second.}
+
+% ===========================================================================
+\section{Methods and results}
+\label{sec:methods}
+
+% ---------------------------------------------------------------------------
+\subsection{Step 1: Frequency and TF-IDF}
+\label{sec:tfidf}
+
+\todo{Mentions are concentrated: 43 abstracts have none, 16 have one, the maximum is 16.
+Describe the top features: soil, microbial, carbon, hairy\_vetch, organic,
+ectomycorrhizal, mycorrhizal, fungi, rye. Note they mix forest/fungal and crop terms.}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.65\linewidth]{10-TF-IDF/nitrogen_distribution.png}
+\caption{Mentions of \term{nitrogen} per abstract.}
+\label{fig:dist}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{10-TF-IDF/10-top_features_both.png}
+\caption{Top 25 features in nitrogen sentences, unstemmed and stemmed, after removing
+stopwords, \term{nitrogen}, one-letter tokens and cue words (terms in at least 2
+sentences).}
+\label{fig:topfeat}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\subsection{Step 2: Named entity recognition}
+\label{sec:ner}
+
+spaCy's \texttt{en\_core\_web\_sm} \citep{honnibal2020} was run on the nitrogen sentences and the full abstracts.
+GPE/LOC entities were reviewed by hand: 14 real places were kept and grouped by country,
+and 24 were excluded as mislabels. Places named anywhere in an abstract were attached
+to all of its nitrogen sentences.
+
+\begin{table}[htbp]
+\centering
+\caption{Study places attached to the 166 nitrogen sentences.}
+\label{tab:places}
+\begin{tabular}{lr}
+\toprule
+Country or region & Sentences \\
+\midrule
+Japan & 34 \\
+China & 13 \\
+Netherlands & 5 \\
+Zambia & 4 \\
+Africa (region) & 4 \\
+Arctic (region) & 2 \\
+North America (region) & 1 \\
+USA & 1 \\
+Kenya & 1 \\
+\midrule
+No place named & 106 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\todo{Interpret: place acts as a proxy for the research setting (Japanese studies lean
+management: Hokkaido dairy farms, cover crops; Chinese studies lean ecological).
+Mislabels: bacterial taxa tagged as places (e.g.\ Proteobacteria, 13), genes (nirK),
+chemicals (Pb, ZnO); fungi tagged PERSON; Kabwe and Lusaka tagged ORG and so missing
+from the counts; ``U.S'' unreviewed. Entity types in full abstracts: CARDINAL 264,
+DATE 126, PERSON 126, GPE 107, ORG 96.}
+
+% ---------------------------------------------------------------------------
+\subsection{Step 3: Contextual embeddings}
+\label{sec:bert}
+
+Following the course tutorial, sentences were embedded with \texttt{all-MiniLM-L6-v2}
+(384 dimensions) and compared with a TF-IDF baseline by cosine similarity, first on a
+12-sentence test set and then on all 166 sentences.
+\todo{Describe the test set: two notation variants (abbreviated original vs.\ expanded
+text), a paraphrase pair, two ecological, two management, one with both uses, one control.}
+
+\begin{table}[htbp]
+\centering
+\caption{Cosine similarity on the test-set comparisons.}
+\label{tab:pairs}
+\begin{tabular}{lrrr}
+\toprule
+Comparison & TF-IDF & BERT & BERT $-$ TF-IDF \\
+\midrule
+Notation A: ``N'' vs.\ ``nitrogen'' & 1.00 & 0.95 & $-0.05$ \\
+Notation B: N, ECM, SOM & 0.88 & 0.88 & 0.00 \\
+Paraphrase pair & 0.27 & 0.62 & 0.35 \\
+Ecological vs.\ ecological & 0.09 & 0.66 & 0.57 \\
+Management vs.\ management & 0.09 & 0.40 & 0.31 \\
+Ecological vs.\ management (avg.\ of 4) & 0.11 & 0.48 & 0.37 \\
+Both uses vs.\ ecological (avg.\ of 2) & 0.10 & 0.63 & 0.53 \\
+Both uses vs.\ management (avg.\ of 2) & 0.08 & 0.52 & 0.45 \\
+Control vs.\ all others (avg.\ of 11) & 0.11 & 0.45 & 0.34 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Do the cue labels separate? Average similarity over all 166 sentences.}
+\label{tab:sep}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Within eco. & Within mgmt. & Eco.\ vs.\ mgmt. & Separation (SDs) \\
+\midrule
+TF-IDF & 0.063 & 0.070 & 0.049 & 0.36 \\
+BERT & 0.470 & 0.456 & 0.408 & 0.47 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\todo{Interpret Tables~\ref{tab:pairs}--\ref{tab:sep}: TF-IDF cannot see paraphrase
+(0.27 vs.\ 0.62); both methods separate the labels only weakly, BERT slightly more
+(0.47 vs.\ 0.36 SDs); the two methods agree only moderately (Spearman 0.36 over
+13,695 pairs). Management sentences are less similar to each other than ecological ones
+under BERT (0.456 vs.\ 0.470).}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}
+  \includegraphics[width=\linewidth]{30-bert/40_pca_cue_labels.png}
+  \caption{By cue label}
+\end{subfigure}\hfill
+\begin{subfigure}{0.49\linewidth}
+  \includegraphics[width=\linewidth]{30-bert/41_pca_countries.png}
+  \caption{By study country}
+\end{subfigure}
+\caption{PCA of BERT sentence embeddings (PC1 9.7\%, PC2 7.1\% of variance).}
+\label{fig:pca}
+\end{figure}
+
+\todo{PC1 separates management (left, mean $-0.22$) from ecological (mean $+0.09$).
+MDS on cosine distances (Appendix~\ref{app:figs}) gives the same picture but fits poorly
+(stress-1 0.316 \citep{kruskal1964}; correlation with real distances 0.726).}
+
+\paragraph{Semantic search.} Five queries, each describing one use of nitrogen, were
+searched against all 166 sentences (Table~\ref{tab:search}, Figure~\ref{fig:search}).
+
+\begin{table}[htbp]
+\centering
+\caption{Cue labels of each query's top 10 hits.}
+\label{tab:search}
+\begin{tabular}{llrrrrr}
+\toprule
+Query & Expected & Match & Eco. & Mgmt. & Mixed & None \\
+\midrule
+Plant nutrient & ecological & 4 & 4 & 3 & 3 & 0 \\
+Microbial cycling & ecological & 5 & 5 & 0 & 4 & 1 \\
+Loss to environment & management & 1 & 4 & 1 & 3 & 2 \\
+Fertilizer input & management & 6 & 1 & 6 & 3 & 0 \\
+Measured property & --- & --- & 3 & 2 & 0 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{30-bert/53_search_label_mix.png}
+\caption{Label mix of each query's top 10 hits; outlined segments carry the expected label.}
+\label{fig:search}
+\end{figure}
+
+\todo{Loss framing is weak (1/10). The measured-property query pulls 5 sentences with no
+cue words: a third use. Uncued hits expose cue-list gaps, e.g.\ ``ammonia oxidizers''
+without a hyphen (text14.7), ``depletion'' (text85.12).}
+
+\paragraph{Masked language modeling.} One word was masked in each probe sentence, and
+general BERT (\texttt{bert-base-uncased}) and SciBERT predicted it.
+
+\begin{table}[htbp]
+\centering
+\caption{Rank (and probability) of the original word.}
+\label{tab:mlm}
+\begin{tabular}{lllrr}
+\toprule
+Probe & Type & Masked word & BERT & SciBERT \\
+\midrule
+Organic to \_\_ nitrogen & domain & inorganic & 1 (0.51) & 1 (0.91) \\
+\_\_ nutrients & domain & limiting & 110 (0.001) & 1 (0.39) \\
+Fungi compete for \_\_ & domain & nitrogen & 5 (0.03) & 48 (0.002) \\
+N$_2$O emitted from \_\_ & domain & fertilizer & n/a$^\ast$ & 11 (0.02) \\
+Nitrification leads to nitrogen \_\_ & domain & loss & 2 (0.06) & 4 (0.06) \\
+Plants take up \_\_ & ecological & nitrogen & 1 (0.94) & 1 (0.89) \\
+Dairy farm \_\_ surplus & management & nitrogen & 99 (0.00) & 1 (0.65) \\
+Total carbon and \_\_ & measured & nitrogen & 1 (0.44) & 1 (0.70) \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize $^\ast$Split into word pieces by BERT's vocabulary, so not scored.}
+\end{tabular}
+\end{table}
+
+\todo{Key result: both models recover nitrogen in its ecological and measured uses, but
+only SciBERT recognizes the management use (BERT guesses ``milk'', ``food''). SciBERT also
+knows ``limiting nutrients''; BERT does better on the fungal probe.}
+
+% ---------------------------------------------------------------------------
+\subsection{Step 4: Supervised classification}
+\label{sec:logit}
+
+\paragraph{Design.} Training used all 35 management sentences and 35 ecological sentences
+sampled without replacement (seed \todo{685?}), so the classes are balanced and the baseline
+is 0.50. Features were TF-IDF weights with \term{nitrogen}, one-letter tokens and
+\emph{all cue words removed}, so the model cannot relearn the labeling rule; vocabulary
+and IDF came from the training sentences only. Models were L2 logistic regression (main),
+L1, and L2 with cues kept (leakage check), fit with glmnet. Five-fold cross-validation was
+grouped by abstract and stratified by label, so no paper contributes sentences to both
+training and test folds; $\lambda$ was chosen by cross-validated deviance over a fixed grid
+($10$ to $10^{-4}$), because glmnet's default ridge grid over-shrank every coefficient.
+\todo{One sentence on why sentences, not abstracts: 18 of 45 abstracts use nitrogen both
+ways and only 5 are purely management.}
+
+\begin{table}[htbp]
+\centering
+\caption{Cross-validated performance (70 sentences).}
+\label{tab:logit}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Nonzero & Accuracy & F1 eco. & F1 mgmt. & Macro F1 \\
+\midrule
+Baseline (always ecological) & --- & 0.500 & 0.667 & 0.000 & 0.333 \\
+L2, cues removed (main) & 180 & 0.771 & 0.778 & 0.765 & 0.771 \\
+L1, cues removed & 31 & 0.586 & 0.540 & 0.623 & 0.582 \\
+L2, cues kept (leakage check) & 201 & 0.786 & 0.805 & 0.762 & 0.784 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\todo{Report the seed range here once you have 2--3 seeds (46\_seed\_log.csv).
+Confusion matrix (main model): ecological 28 correct / 7 wrong; management 26 / 9.
+The 32 ecological sentences left out of the sample: 23/32 correct.}
+
+\todo{Interpret: context alone reaches 0.77; keeping the cue words adds only 1.5 points,
+so the context around nitrogen carries nearly all of the signal. L1 with 31 words is
+much weaker: the signal is spread over many words.}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{40-logit/40_top_features.png}
+\caption{Top L2 coefficients (stem, most common word). Positive values push toward
+management.}
+\label{fig:coef}
+\end{figure}
+
+\todo{Features: ecological side = organic, pH, abundance, mycorrhizal, forest, canopy,
+genes, prokaryotic, molybdenum; management side = agricultural, lettuce, farm, reduce,
+chemical, hairy\_vetch, dairy, rye. Same study-system split as Step 2 and PC1. Note the
+generic words (thus, also, important, effect) and study-specific words (lettuce, dairy).}
+
+\paragraph{Errors.} \todo{Three kinds, with sentence IDs from 44\_misclassified.md:
+(1) cue label wrong or matched the wrong word: ``islands of fertility'' (text1.4),
+``leaching loss'' only as a measured variable (text64.6); (2) genuinely both uses:
+legumes fix nitrogen and replace chemical fertilizer (text69.2, 0.49); (3) setting words
+outweigh process words: molybdenum in N fixation (text86.1, 0.73). Hokkaido dairy-farm
+sentences (text72.8, 72.10, 72.13) fail because their abstract is held out as a whole.}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{40-logit/41_remaining_probs.png}
+\caption{Predicted probability of management for the 96 sentences not used in training.}
+\label{fig:remaining}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Predictions for sentences not used in training.}
+\label{tab:remaining}
+\begin{tabular}{lrrrrr}
+\toprule
+Group & $n$ & Mean P(mgmt.) & Pred.\ eco. & Pred.\ mgmt. & Uncertain (0.4--0.6) \\
+\midrule
+Ecological (not sampled) & 32 & 0.35 & 23 & 9 & 13 \\
+Mixed & 31 & 0.60 & 12 & 19 & 3 \\
+None & 33 & 0.39 & 22 & 11 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\todo{Mixed sentences lean management and are rarely uncertain. ``None'' sentences are
+not concentrated near 0.5. Cover-crop sentences with no cue words score 0.90--0.96
+management (text58.6, text58.9, text82.7): the model finds management uses the cue
+lists missed.}
+
+% ===========================================================================
+\section{Synthesis}
+\label{sec:synthesis}
+
+\todo{About 1 page. (1) Convergent evidence: NER (place as research setting), PCA (PC1),
+and classifier features (forest/fungal vs.\ farm/crop) all show that the meaning of
+nitrogen is tied to the study system. (2) A third use, nitrogen as a measured variable
+(total N, inorganic N, microbial biomass N), appears in semantic search and the MLM
+probes; propose a three-way scheme. (3) What each method sees and misses: TF-IDF misses
+paraphrase; general BERT misses the management sense; the classifier extends the labels
+to uncued cover-crop sentences. (4) Cue lists: useful but noisy (fertility, nitrous oxide
+in natural systems) and incomplete (unhyphenated ammonia oxidizers, depletion).}
+
+% ===========================================================================
+\section{Limitations}
+\label{sec:limits}
+
+\todo{About 0.5 page. Keep each point to one or two sentences.}
+\begin{itemize}
+  \item \textbf{Corpus:} 88 curated abstracts, collected around particular labs and
+        topics; Japan-heavy; abstracts only; English only. Only 45 abstracts and 166
+        sentences contain the concept.
+  \item \textbf{Weak labels:} cue lists and test set are author-designed; accuracy
+        measures agreement with the cue rule, not with true meaning, and some ``errors''
+        are label errors. No human-annotated validation set.
+  \item \textbf{Small classifier sample:} 70 training sentences (one sentence $\approx$
+        1.4 accuracy points); results vary with the random draw. Vocabulary, IDF and
+        $\lambda$ were chosen on the same sentences used for cross-validation, so scores
+        are slightly optimistic; study-specific words (lettuce, dairy) do not generalize.
+  \item \textbf{General-domain models on scientific text:} \texttt{en\_core\_web\_sm}
+        mislabels taxa, genes and chemicals; MiniLM and BERT-base handle domain terms
+        poorly; places are attached at the abstract level.
+  \item \textbf{Projections:} PCA shows 16.8\% of the variance; MDS stress-1 0.316 is a
+        poor fit. Both are exploratory.
+  \item \textbf{Preprocessing choices:} undefined abbreviations (e.g.\ 14 standalone ``N'')
+        left as written; nitrogenase excluded; stopword and sentence-splitting choices.
+\end{itemize}
+
+% ===========================================================================
+\section{Conclusion and future work}
+\label{sec:conclusion}
+
+\todo{About 0.25 page. Answer the research question in two sentences. Future work:
+hand-label a subset; three-way label scheme (ecological, management, measured);
+SciBERT sentence embeddings; larger, more diverse corpus and full texts; a scientific NER
+model.}
+
+\paragraph{Reproducibility.} Code and data are at \todo{GitHub URL: \texttt{\textbackslash url\{...\}}}. Running
+\texttt{bash 10-Code/00-run\_all.sh} regenerates every output and \texttt{RESULTS.md}
+(full tables) from \texttt{00-Data} and \texttt{10-Code}. Software: R 4.6.1 (quanteda
+4.5.0, glmnet 5.2); Python 3.15 (scikit-learn 1.9.1, torch 2.15, transformers 5.26,
+spaCy with \texttt{en\_core\_web\_sm}).
+\todo{AI-assistance statement if your course requires one.}
+
+% ===========================================================================
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% ===========================================================================
+\appendix
+
+\section{Cue-word lists}
+\label{app:cues}
+\todo{Copy from 00-Data/cue\_lists.json. An asterisk matches any ending.}
+
+\begin{description}
+  \item[Ecological:] \todo{list}
+  \item[Management:] \todo{list}
+  \item[Management phrases:] \todo{list}
+\end{description}
+
+\section{Additional figures}
+\label{app:figs}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}
+  \includegraphics[width=\linewidth]{30-bert/42_mds_cue_labels.png}
+  \caption{By cue label}
+\end{subfigure}\hfill
+\begin{subfigure}{0.49\linewidth}
+  \includegraphics[width=\linewidth]{30-bert/44_mds_countries_named_only.png}
+  \caption{By study country (named places only)}
+\end{subfigure}
+\caption{MDS of BERT sentence embeddings, cosine distance (stress-1 0.316).}
+\label{fig:mds}
+\end{figure}
+
+\end{document}
