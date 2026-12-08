@@ -1,0 +1,1150 @@
+[
+  {
+    "sent_id": "text1.1",
+    "doc_id": "text1",
+    "entity": "Nitrogen",
+    "entity_label": "ORG",
+    "entity_sent": "Nitrogen is one of the most common limiting nutrients for primary production in terrestrial ecosystems."
+  },
+  {
+    "sent_id": "text1.1",
+    "doc_id": "text1",
+    "entity": "one",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Nitrogen is one of the most common limiting nutrients for primary production in terrestrial ecosystems."
+  },
+  {
+    "sent_id": "text1.4",
+    "doc_id": "text1",
+    "entity": "three",
+    "entity_label": "CARDINAL",
+    "entity_sent": "To elucidate the effects of tamarisks on the soil microbial community, and thus nitrogen dynamics, by creating \"islands of fertility\" and \"islands of salinity,\" we collected soil samples from under tamarisk crowns and adjacent barren areas at three habitats in the summer and fall."
+  },
+  {
+    "sent_id": "text1.4",
+    "doc_id": "text1",
+    "entity": "the summer",
+    "entity_label": "DATE",
+    "entity_sent": "To elucidate the effects of tamarisks on the soil microbial community, and thus nitrogen dynamics, by creating \"islands of fertility\" and \"islands of salinity,\" we collected soil samples from under tamarisk crowns and adjacent barren areas at three habitats in the summer and fall."
+  },
+  {
+    "sent_id": "text2.1",
+    "doc_id": "text2",
+    "entity": "Mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "Mycorrhizal fungi have considerable effects on soil carbon storage, as they control the decomposition of soil organic matter, by modifying the amount of soil nitrogen available for free-living microbes."
+  },
+  {
+    "sent_id": "text2.2",
+    "doc_id": "text2",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "Through their access to organic nitrogen, ectomycorrhizal fungi compete with free-living soil microbes; this competition is thought to slow down soil organic matter decomposition."
+  },
+  {
+    "sent_id": "text2.3",
+    "doc_id": "text2",
+    "entity": "mycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "However, arbuscular mycorrhizal fungi cannot decompose soil organic matter, and therefore must wait for nitrogen to first be processed by free-living microbes."
+  },
+  {
+    "sent_id": "text2.3",
+    "doc_id": "text2",
+    "entity": "first",
+    "entity_label": "ORDINAL",
+    "entity_sent": "However, arbuscular mycorrhizal fungi cannot decompose soil organic matter, and therefore must wait for nitrogen to first be processed by free-living microbes."
+  },
+  {
+    "sent_id": "text2.4",
+    "doc_id": "text2",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "It is unclear what form of nitrogen the ectomycorrhizal fungi and free-living microbes compete for, or which microbial groups compete for nitrogen with ectomycorrhizal fungi."
+  },
+  {
+    "sent_id": "text2.6",
+    "doc_id": "text2",
+    "entity": "arbuscular mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "Simple comparisons between arbuscular mycorrhizal forests and ectomycorrhizal forests are not sufficient to assert that mycorrhizal types would determine the nitrogen transformation steps in soil, because soil physiochemistry, which strongly affects nitrogen transformation steps, differs between the forests."
+  },
+  {
+    "sent_id": "text2.6",
+    "doc_id": "text2",
+    "entity": "mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "Simple comparisons between arbuscular mycorrhizal forests and ectomycorrhizal forests are not sufficient to assert that mycorrhizal types would determine the nitrogen transformation steps in soil, because soil physiochemistry, which strongly affects nitrogen transformation steps, differs between the forests."
+  },
+  {
+    "sent_id": "text2.10",
+    "doc_id": "text2",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "In ectomycorrhizal forests, the ammonia-oxidizing prokaryotic abundance was low, whereas that of ectomycorrhizal fungi was high, resulting in lower nitrate nitrogen content than in arbuscular mycorrhizal forests."
+  },
+  {
+    "sent_id": "text2.12",
+    "doc_id": "text2",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "However, the limitation of ectomycorrhizal fungi on nitrate nitrogen production would result in a feedback that will accelerate plant dependence on these fungi, thereby raising soil carbon storage through an increase in the ectomycorrhizal biomass and plant carbon investment in soils."
+  },
+  {
+    "sent_id": "text3.5",
+    "doc_id": "text3",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "At forest edges, ectomycorrhizal fungi were replaced by plant and animal pathogens, as well as copiotrophic, xenobiotic-degrading, and nitrogen-cycling bacteria, including nitrifiers and denitrifiers."
+  },
+  {
+    "sent_id": "text4.5",
+    "doc_id": "text4",
+    "entity": "three",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We divided the nitrogen transformation process into three steps: (i) organic matter degradation, (ii) nitrogen mineralization, and (iii) nitrification, which are driven primarily by fungi, prokaryotes, and ammonia oxidizers, respectively."
+  },
+  {
+    "sent_id": "text7.1",
+    "doc_id": "text7",
+    "entity": "Nitrogen",
+    "entity_label": "ORG",
+    "entity_sent": "Nitrogen is an essential plant nutrient, and plants can take up nitrogen from several sources, including via mycorrhizal fungal associations."
+  },
+  {
+    "sent_id": "text7.1",
+    "doc_id": "text7",
+    "entity": "mycorrhizal fungal associations",
+    "entity_label": "PERSON",
+    "entity_sent": "Nitrogen is an essential plant nutrient, and plants can take up nitrogen from several sources, including via mycorrhizal fungal associations."
+  },
+  {
+    "sent_id": "text7.2",
+    "doc_id": "text7",
+    "entity": "arbuscular mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "The nitrogen uptake patterns of understory plants may vary beneath different types of overstory trees, especially through the difference in their type of mycorrhizal association (arbuscular mycorrhizal or ectomycorrhizal), because soil mycorrhizal community and nitrogen availability differ beneath arbuscular mycorrhizal (non-ectomycorrhizal) and ectomycorrhizal overstory trees (e.g., relatively low nitrate content beneath ectomycorrhizal overstory trees)."
+  },
+  {
+    "sent_id": "text7.2",
+    "doc_id": "text7",
+    "entity": "ectomycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "The nitrogen uptake patterns of understory plants may vary beneath different types of overstory trees, especially through the difference in their type of mycorrhizal association (arbuscular mycorrhizal or ectomycorrhizal), because soil mycorrhizal community and nitrogen availability differ beneath arbuscular mycorrhizal (non-ectomycorrhizal) and ectomycorrhizal overstory trees (e.g., relatively low nitrate content beneath ectomycorrhizal overstory trees)."
+  },
+  {
+    "sent_id": "text7.2",
+    "doc_id": "text7",
+    "entity": "mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "The nitrogen uptake patterns of understory plants may vary beneath different types of overstory trees, especially through the difference in their type of mycorrhizal association (arbuscular mycorrhizal or ectomycorrhizal), because soil mycorrhizal community and nitrogen availability differ beneath arbuscular mycorrhizal (non-ectomycorrhizal) and ectomycorrhizal overstory trees (e.g., relatively low nitrate content beneath ectomycorrhizal overstory trees)."
+  },
+  {
+    "sent_id": "text7.4",
+    "doc_id": "text7",
+    "entity": "δ15N",
+    "entity_label": "ORG",
+    "entity_sent": "We measured arbuscular mycorrhizal fungal community composition of roots and natural abundance stable isotopic composition of nitrogen (δ15N) in plant leaves, roots, and soils."
+  },
+  {
+    "sent_id": "text7.7",
+    "doc_id": "text7",
+    "entity": "δ15N",
+    "entity_label": "ORG",
+    "entity_sent": "Beneath ectomycorrhizal overstory trees, understory trees had consistently lower leaf than root δ15N, suggesting they depended on mycorrhizal fungi for nitrogen acquisition since mycorrhizal fungi transfer isotopically light nitrogen to host plants."
+  },
+  {
+    "sent_id": "text7.7",
+    "doc_id": "text7",
+    "entity": "mycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "Beneath ectomycorrhizal overstory trees, understory trees had consistently lower leaf than root δ15N, suggesting they depended on mycorrhizal fungi for nitrogen acquisition since mycorrhizal fungi transfer isotopically light nitrogen to host plants."
+  },
+  {
+    "sent_id": "text7.7",
+    "doc_id": "text7",
+    "entity": "mycorrhizal fungi transfer",
+    "entity_label": "PERSON",
+    "entity_sent": "Beneath ectomycorrhizal overstory trees, understory trees had consistently lower leaf than root δ15N, suggesting they depended on mycorrhizal fungi for nitrogen acquisition since mycorrhizal fungi transfer isotopically light nitrogen to host plants."
+  },
+  {
+    "sent_id": "text10.4",
+    "doc_id": "text10",
+    "entity": "Cercidiphyllum",
+    "entity_label": "ORG",
+    "entity_sent": "Here, we compared soil nitrogen availability, including net nitrogen mineralization and nitrification rate, and microbial communities between canopy soils (organic soils) collected at various heights of a large Cercidiphyllum japonicum tree and ground soils (organic and mineral soils) in a cool-temperate old-growth forest of Japan."
+  },
+  {
+    "sent_id": "text10.4",
+    "doc_id": "text10",
+    "entity": "Japan",
+    "entity_label": "GPE",
+    "entity_sent": "Here, we compared soil nitrogen availability, including net nitrogen mineralization and nitrification rate, and microbial communities between canopy soils (organic soils) collected at various heights of a large Cercidiphyllum japonicum tree and ground soils (organic and mineral soils) in a cool-temperate old-growth forest of Japan."
+  },
+  {
+    "sent_id": "text20.1",
+    "doc_id": "text20",
+    "entity": "mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "Forest mycorrhizal type and soil acidity strongly influence soil nitrogen availability."
+  },
+  {
+    "sent_id": "text20.4",
+    "doc_id": "text20",
+    "entity": "three",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We investigated belowground microbial communities and nitrogen cycling across three microhabitats—roots, rhizosphere soils, and bulk soils—in six forest ecosystems with varying ectomycorrhizal tree abundance and soil acidity."
+  },
+  {
+    "sent_id": "text20.4",
+    "doc_id": "text20",
+    "entity": "six",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We investigated belowground microbial communities and nitrogen cycling across three microhabitats—roots, rhizosphere soils, and bulk soils—in six forest ecosystems with varying ectomycorrhizal tree abundance and soil acidity."
+  },
+  {
+    "sent_id": "text20.5",
+    "doc_id": "text20",
+    "entity": "two",
+    "entity_label": "CARDINAL",
+    "entity_sent": "These included pure cedar plantations, cedar plantations mixed with ectomycorrhizal-associated trees, and ectomycorrhizal-dominated forests, located at two types of sites differing in soil acidity (low acidity: pH > 5, high acidity: pH < 5) but both characterized by relatively low mineral soil C to nitrogen ratios."
+  },
+  {
+    "sent_id": "text20.8",
+    "doc_id": "text20",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "Moreover, competitive interactions between ectomycorrhizal fungi and ammonia-oxidizing archaea may suppress nitrate nitrogen contents in low acidity sites."
+  },
+  {
+    "sent_id": "text23.1",
+    "doc_id": "text23",
+    "entity": "mycorrhizal",
+    "entity_label": "PERSON",
+    "entity_sent": "Forest mycorrhizal type is getting more attention as a potentially significant factor controlling carbon and nitrogen cycling."
+  },
+  {
+    "sent_id": "text23.3",
+    "doc_id": "text23",
+    "entity": "ectomycorrhizal fungi",
+    "entity_label": "PERSON",
+    "entity_sent": "However, it is still unclear whether such characteristics stem from the low organic matter quality inherent in the ectomycorrhizal forest or other biotic and abiotic factors, such as competition for nitrogen between ectomycorrhizal fungi and free-living microbes."
+  },
+  {
+    "sent_id": "text23.4",
+    "doc_id": "text23",
+    "entity": "arbuscular mycorrhizal-symbiotic",
+    "entity_label": "PERSON",
+    "entity_sent": "We conducted soil and litter reciprocal transplant experiments between arbuscular mycorrhizal-symbiotic black locust and ectomycorrhizal-symbiotic oak forests to separate the effects of organic matter quality and forest type (i.e., factors including ectomycorrhizal fungal presence and soil physicochemical properties) on decomposition rates and nitrogen availability."
+  },
+  {
+    "sent_id": "text28.6",
+    "doc_id": "text28",
+    "entity": "Glomeromycotina",
+    "entity_label": "PRODUCT",
+    "entity_sent": "Recent studies have highlighted the roles of lipids/fatty acids in plant-to-fungus carbon transport and potential contributions of Glomeromycotina fungi to plant nitrogen nutrition."
+  },
+  {
+    "sent_id": "text33.5",
+    "doc_id": "text33",
+    "entity": "pH",
+    "entity_label": "ORG",
+    "entity_sent": "Soil physical properties (temperature, moisture, active layer thaw depth) were measured, and samples were analysed for carbon concentration, nitrogen concentration, and pH."
+  },
+  {
+    "sent_id": "text33.8",
+    "doc_id": "text33",
+    "entity": "six",
+    "entity_label": "CARDINAL",
+    "entity_sent": "All six phyla correlated with at least one of the soil chemical properties (% carbon, % nitrogen, carbon : nitrogen, pH); however, a single predictor was not identified, suggesting that each bacterial phylum responds differently to soil characteristics."
+  },
+  {
+    "sent_id": "text33.8",
+    "doc_id": "text33",
+    "entity": "at least one",
+    "entity_label": "CARDINAL",
+    "entity_sent": "All six phyla correlated with at least one of the soil chemical properties (% carbon, % nitrogen, carbon : nitrogen, pH); however, a single predictor was not identified, suggesting that each bacterial phylum responds differently to soil characteristics."
+  },
+  {
+    "sent_id": "text41.4",
+    "doc_id": "text41",
+    "entity": "ref",
+    "entity_label": "ORG",
+    "entity_sent": "Soybean is a globally important leguminous crop, and hosts symbiotic nitrogen-fixing soil bacteria (rhizobia) that can also produce nitrous oxide (ref."
+  },
+  {
+    "sent_id": "text45.5",
+    "doc_id": "text45",
+    "entity": "5 cm",
+    "entity_label": "QUANTITY",
+    "entity_sent": "We found that microbial communities harboring denitrification genes in the top 5 cm of soil distributed according to soil depth, water-soluble carbon, and nitrate nitrogen."
+  },
+  {
+    "sent_id": "text47.3",
+    "doc_id": "text47",
+    "entity": "Nitrogen",
+    "entity_label": "ORG",
+    "entity_sent": "This study assessed the potential of chicken manure, triple superphosphate and a blended fertilizer (consisting of Nitrogen, Phosphorous and Potassium fertilizer and composted chicken manure) to reduce lead, zinc and cadmium in soils and their accumulation in maize grown near the Kabwe mine."
+  },
+  {
+    "sent_id": "text47.3",
+    "doc_id": "text47",
+    "entity": "Phosphorous",
+    "entity_label": "PRODUCT",
+    "entity_sent": "This study assessed the potential of chicken manure, triple superphosphate and a blended fertilizer (consisting of Nitrogen, Phosphorous and Potassium fertilizer and composted chicken manure) to reduce lead, zinc and cadmium in soils and their accumulation in maize grown near the Kabwe mine."
+  },
+  {
+    "sent_id": "text47.3",
+    "doc_id": "text47",
+    "entity": "Kabwe",
+    "entity_label": "ORG",
+    "entity_sent": "This study assessed the potential of chicken manure, triple superphosphate and a blended fertilizer (consisting of Nitrogen, Phosphorous and Potassium fertilizer and composted chicken manure) to reduce lead, zinc and cadmium in soils and their accumulation in maize grown near the Kabwe mine."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "Pb",
+    "entity_label": "GPE",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "62.2",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "33.6",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "PbO",
+    "entity_label": "ORG",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "ZnO",
+    "entity_label": "GPE",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.2",
+    "doc_id": "text50",
+    "entity": "0-0.048",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of a slag containing high levels of Pb and Zn (62.2 and 33.6 g kg-1 slag as PbO and ZnO, respectively, sampled from a site formerly used as a lead and zinc mine) on the nitrogen cycle when mixed with soil (0-0.048 g slag g-1 soil)."
+  },
+  {
+    "sent_id": "text50.10",
+    "doc_id": "text50",
+    "entity": "0.68 to 0.65",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Bacterial community functional analysis showed the proportion of bacterial DNA sequences related to nitrogen metabolism was depressed with increasing slag, from 0.68 to 0.65."
+  },
+  {
+    "sent_id": "text54.1",
+    "doc_id": "text54",
+    "entity": "Nitrogen",
+    "entity_label": "ORG",
+    "entity_sent": "Nitrogen mineralization, the conversion of organic nitrogen into inorganic nitrogen, plant available nitrogen, is a microbe-mediated processes."
+  },
+  {
+    "sent_id": "text54.6",
+    "doc_id": "text54",
+    "entity": "5-25 days",
+    "entity_label": "DATE",
+    "entity_sent": "Fungal DNA in all cover crop-treated soils peaked within 5-25 days following residue incorporation, which was also the critical period for nitrogen mineralization."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Mortierellaceae",
+    "entity_label": "PERSON",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Hypomicrobiaceae",
+    "entity_label": "PERSON",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Aspergillaceae",
+    "entity_label": "PERSON",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Actinosynnemataceae",
+    "entity_label": "GPE",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "SAR202",
+    "entity_label": "GPE",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Parachlamydiaceae",
+    "entity_label": "PERSON",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "keystone",
+    "entity_label": "PERSON",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Clostridiaceae",
+    "entity_label": "ORG",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Cystofilobasidiaceae",
+    "entity_label": "ORG",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text54.9",
+    "doc_id": "text54",
+    "entity": "Dolo 23",
+    "entity_label": "LAW",
+    "entity_sent": "The dominant (e.g., Mortierellaceae, Hypomicrobiaceae, and Aspergillaceae), influenced (i.e., Actinosynnemataceae, unidentified SAR202, and Parachlamydiaceae), and keystone (e.g., Clostridiaceae, Cystofilobasidiaceae, and Dolo 23) taxa were positively or negatively correlated with nitrogen availability indicators (i.e., soil inorganic nitrogen, β-glucosidase enzyme activity, and soil microbial biomass) in each cover crop-treated soil."
+  },
+  {
+    "sent_id": "text55.6",
+    "doc_id": "text55",
+    "entity": "47.5%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Lettuce nitrogen use efficiency was maximum in rye+hairy vetch (47.5%) and hairy vetch (27.1%); thus, soil inorganic nitrogen supplied in decomposition was efficiently used."
+  },
+  {
+    "sent_id": "text55.6",
+    "doc_id": "text55",
+    "entity": "27.1%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Lettuce nitrogen use efficiency was maximum in rye+hairy vetch (47.5%) and hairy vetch (27.1%); thus, soil inorganic nitrogen supplied in decomposition was efficiently used."
+  },
+  {
+    "sent_id": "text55.7",
+    "doc_id": "text55",
+    "entity": "-2.31%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Meanwhile, rye retained soil inorganic nitrogen concentration (lettuce nitrogen use efficiency, -2.31%)."
+  },
+  {
+    "sent_id": "text55.8",
+    "doc_id": "text55",
+    "entity": "8",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Compared with control, hairy vetch sequentially promoted β-glucosidase enzyme activity and soil microbial biomass for 8 and 2 times during the nitrogen mineralization process, respectively, assuming the roles of soil microorganisms on inorganic nitrogen regulation from cover crop residues."
+  },
+  {
+    "sent_id": "text55.8",
+    "doc_id": "text55",
+    "entity": "2",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Compared with control, hairy vetch sequentially promoted β-glucosidase enzyme activity and soil microbial biomass for 8 and 2 times during the nitrogen mineralization process, respectively, assuming the roles of soil microorganisms on inorganic nitrogen regulation from cover crop residues."
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "entity": "Nitrogen",
+    "entity_label": "ORG",
+    "entity_sent": "Nitrogen application rates were 250 kg N ha-1 of synthetic fertilizer and 272 kg N ha-1 of cow manure compost for cabbage, and 120 kg N ha-1 of synthetic fertilizer and 136 kg N ha-1 of cow manure compost for potato, respectively."
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "entity": "250 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "Nitrogen application rates were 250 kg N ha-1 of synthetic fertilizer and 272 kg N ha-1 of cow manure compost for cabbage, and 120 kg N ha-1 of synthetic fertilizer and 136 kg N ha-1 of cow manure compost for potato, respectively."
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "entity": "272 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "Nitrogen application rates were 250 kg N ha-1 of synthetic fertilizer and 272 kg N ha-1 of cow manure compost for cabbage, and 120 kg N ha-1 of synthetic fertilizer and 136 kg N ha-1 of cow manure compost for potato, respectively."
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "entity": "120 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "Nitrogen application rates were 250 kg N ha-1 of synthetic fertilizer and 272 kg N ha-1 of cow manure compost for cabbage, and 120 kg N ha-1 of synthetic fertilizer and 136 kg N ha-1 of cow manure compost for potato, respectively."
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "entity": "136 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "Nitrogen application rates were 250 kg N ha-1 of synthetic fertilizer and 272 kg N ha-1 of cow manure compost for cabbage, and 120 kg N ha-1 of synthetic fertilizer and 136 kg N ha-1 of cow manure compost for potato, respectively."
+  },
+  {
+    "sent_id": "text58.2",
+    "doc_id": "text58",
+    "entity": "Vicia villosa R",
+    "entity_label": "PERSON",
+    "entity_sent": "We evaluated the effects of hairy vetch (Vicia villosa R.) residue management and the biculture of hairy vetch and rye (Secale cereale L.) on soil organic carbon and total nitrogen, microbial biomass nitrogen, soil inorganic nitrogen, and tomato yield for 2 yr in a plastic high tunnel."
+  },
+  {
+    "sent_id": "text58.2",
+    "doc_id": "text58",
+    "entity": "Secale",
+    "entity_label": "PRODUCT",
+    "entity_sent": "We evaluated the effects of hairy vetch (Vicia villosa R.) residue management and the biculture of hairy vetch and rye (Secale cereale L.) on soil organic carbon and total nitrogen, microbial biomass nitrogen, soil inorganic nitrogen, and tomato yield for 2 yr in a plastic high tunnel."
+  },
+  {
+    "sent_id": "text58.2",
+    "doc_id": "text58",
+    "entity": "2",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We evaluated the effects of hairy vetch (Vicia villosa R.) residue management and the biculture of hairy vetch and rye (Secale cereale L.) on soil organic carbon and total nitrogen, microbial biomass nitrogen, soil inorganic nitrogen, and tomato yield for 2 yr in a plastic high tunnel."
+  },
+  {
+    "sent_id": "text58.4",
+    "doc_id": "text58",
+    "entity": "30-cm",
+    "entity_label": "QUANTITY",
+    "entity_sent": "However, cover crop management effects on total nitrogen varied with soil depths (0- to 10- and 10- to 30-cm depths) and years, and hairy vetch incorporation tended to be more effective than other treatments in increasing total nitrogen."
+  },
+  {
+    "sent_id": "text58.4",
+    "doc_id": "text58",
+    "entity": "years",
+    "entity_label": "DATE",
+    "entity_sent": "However, cover crop management effects on total nitrogen varied with soil depths (0- to 10- and 10- to 30-cm depths) and years, and hairy vetch incorporation tended to be more effective than other treatments in increasing total nitrogen."
+  },
+  {
+    "sent_id": "text58.8",
+    "doc_id": "text58",
+    "entity": "C/N",
+    "entity_label": "ORG",
+    "entity_sent": "However, the effects of hairy vetch and rye biculture on microbial biomass nitrogen, inorganic N, and tomato yield varied with C/N ratio of residues and best results were obtained with a C/N ratio of 17.6 than with 23.7."
+  },
+  {
+    "sent_id": "text58.8",
+    "doc_id": "text58",
+    "entity": "C/N",
+    "entity_label": "ORG",
+    "entity_sent": "However, the effects of hairy vetch and rye biculture on microbial biomass nitrogen, inorganic N, and tomato yield varied with C/N ratio of residues and best results were obtained with a C/N ratio of 17.6 than with 23.7."
+  },
+  {
+    "sent_id": "text58.8",
+    "doc_id": "text58",
+    "entity": "17.6",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, the effects of hairy vetch and rye biculture on microbial biomass nitrogen, inorganic N, and tomato yield varied with C/N ratio of residues and best results were obtained with a C/N ratio of 17.6 than with 23.7."
+  },
+  {
+    "sent_id": "text58.8",
+    "doc_id": "text58",
+    "entity": "23.7",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, the effects of hairy vetch and rye biculture on microbial biomass nitrogen, inorganic N, and tomato yield varied with C/N ratio of residues and best results were obtained with a C/N ratio of 17.6 than with 23.7."
+  },
+  {
+    "sent_id": "text58.9",
+    "doc_id": "text58",
+    "entity": "2:1",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Therefore, if an adequate seeding hairy vetch/rye ratio (2:1) is used, hairy vetch and rye biculture is a better management practice to increase soil organic carbon and total nitrogen at topsoil and tomato yield with least residual N."
+  },
+  {
+    "sent_id": "text58.9",
+    "doc_id": "text58",
+    "entity": "N",
+    "entity_label": "NORP",
+    "entity_sent": "Therefore, if an adequate seeding hairy vetch/rye ratio (2:1) is used, hairy vetch and rye biculture is a better management practice to increase soil organic carbon and total nitrogen at topsoil and tomato yield with least residual N."
+  },
+  {
+    "sent_id": "text61.3",
+    "doc_id": "text61",
+    "entity": "65 years",
+    "entity_label": "DATE",
+    "entity_sent": "We investigated the effect of 65 years of liming on nitrogen-cycling processes in the limed and control plots of the Ossekampen long-term grassland experiment in the Netherlands."
+  },
+  {
+    "sent_id": "text61.3",
+    "doc_id": "text61",
+    "entity": "Ossekampen",
+    "entity_label": "GPE",
+    "entity_sent": "We investigated the effect of 65 years of liming on nitrogen-cycling processes in the limed and control plots of the Ossekampen long-term grassland experiment in the Netherlands."
+  },
+  {
+    "sent_id": "text61.3",
+    "doc_id": "text61",
+    "entity": "Netherlands",
+    "entity_label": "GPE",
+    "entity_sent": "We investigated the effect of 65 years of liming on nitrogen-cycling processes in the limed and control plots of the Ossekampen long-term grassland experiment in the Netherlands."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "three",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "spring",
+    "entity_label": "DATE",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "four",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "summer",
+    "entity_label": "DATE",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "PCR",
+    "entity_label": "ORG",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text61.5",
+    "doc_id": "text61",
+    "entity": "nirK",
+    "entity_label": "GPE",
+    "entity_sent": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+  },
+  {
+    "sent_id": "text64.3",
+    "doc_id": "text64",
+    "entity": "two",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Thus, this study aimed to compare two methods of biochar application (surface or mixed) on carbon and nitrogen losses with their related effect on microbial community under carbon-depleted sandy soil."
+  },
+  {
+    "sent_id": "text64.6",
+    "doc_id": "text64",
+    "entity": "10 cm soils",
+    "entity_label": "QUANTITY",
+    "entity_sent": "The soil respiration, leaching loss of organic-carbon and inorganic-nitrogen (as nitrate-nitrogen), microbial biomass carbon at top 10 cm soils, bacterial relative abundance and community structure were measured."
+  },
+  {
+    "sent_id": "text69.10",
+    "doc_id": "text69",
+    "entity": "two",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, the trends of the inorganic-nitrogen concentration changes followed by the addition of hairy vetch and biochar were markedly different between the two soil types."
+  },
+  {
+    "sent_id": "text72.8",
+    "doc_id": "text72",
+    "entity": "Hokkaido",
+    "entity_label": "ORG",
+    "entity_sent": "The Hokkaido dairy farms had a smaller nitrogen surplus and higher nitrogen use efficiency than farms in other countries."
+  },
+  {
+    "sent_id": "text72.9",
+    "doc_id": "text72",
+    "entity": "701 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "The whole farm nitrogen surplus and nitrogen use efficiency ranged from -163 to 701 kg N ha-1 and from 20% to 171% with median values of 40.5 kg N ha-1 and 69.5%, respectively."
+  },
+  {
+    "sent_id": "text72.9",
+    "doc_id": "text72",
+    "entity": "20% to 171%",
+    "entity_label": "PERCENT",
+    "entity_sent": "The whole farm nitrogen surplus and nitrogen use efficiency ranged from -163 to 701 kg N ha-1 and from 20% to 171% with median values of 40.5 kg N ha-1 and 69.5%, respectively."
+  },
+  {
+    "sent_id": "text72.9",
+    "doc_id": "text72",
+    "entity": "40.5 kg",
+    "entity_label": "QUANTITY",
+    "entity_sent": "The whole farm nitrogen surplus and nitrogen use efficiency ranged from -163 to 701 kg N ha-1 and from 20% to 171% with median values of 40.5 kg N ha-1 and 69.5%, respectively."
+  },
+  {
+    "sent_id": "text72.9",
+    "doc_id": "text72",
+    "entity": "69.5%",
+    "entity_label": "PERCENT",
+    "entity_sent": "The whole farm nitrogen surplus and nitrogen use efficiency ranged from -163 to 701 kg N ha-1 and from 20% to 171% with median values of 40.5 kg N ha-1 and 69.5%, respectively."
+  },
+  {
+    "sent_id": "text72.10",
+    "doc_id": "text72",
+    "entity": "One",
+    "entity_label": "CARDINAL",
+    "entity_sent": "One of the possible reasons for the smaller nitrogen surplus and higher nitrogen use efficiency is a lower stocking rate (averaged 1.3 cows ha-1) on Hokkaido dairy farms."
+  },
+  {
+    "sent_id": "text72.10",
+    "doc_id": "text72",
+    "entity": "1.3",
+    "entity_label": "CARDINAL",
+    "entity_sent": "One of the possible reasons for the smaller nitrogen surplus and higher nitrogen use efficiency is a lower stocking rate (averaged 1.3 cows ha-1) on Hokkaido dairy farms."
+  },
+  {
+    "sent_id": "text72.10",
+    "doc_id": "text72",
+    "entity": "Hokkaido",
+    "entity_label": "GPE",
+    "entity_sent": "One of the possible reasons for the smaller nitrogen surplus and higher nitrogen use efficiency is a lower stocking rate (averaged 1.3 cows ha-1) on Hokkaido dairy farms."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "Thaumarchaeota",
+    "entity_label": "GPE",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "6.7%",
+    "entity_label": "PERCENT",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "Chloroflexi",
+    "entity_label": "PERSON",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "12%",
+    "entity_label": "PERCENT",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "Planctomycetes",
+    "entity_label": "ORG",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "entity": "11%",
+    "entity_label": "PERCENT",
+    "entity_sent": "On the other hand, nitrogen-cycling genes for ammonia oxidation and nitrite reductase (NO-forming) were more abundant in velvet bean/maize treatment, and this is possibly due to the increased abundance of Thaumarchaeota (6.7%), Chloroflexi (12%), and Planctomycetes (11%)."
+  },
+  {
+    "sent_id": "text76.8",
+    "doc_id": "text76",
+    "entity": "16S",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Then, we investigated the changes in 16S rRNA bacterial community structures before and after an anaerobic incubation with added glucose-carbon and nitrogen."
+  },
+  {
+    "sent_id": "text77.3",
+    "doc_id": "text77",
+    "entity": "60 years",
+    "entity_label": "DATE",
+    "entity_sent": "However, there is still limited research on how long-term application of nitrogen, P and K fertilizers over 60 years, either individually or in combination, especially in acidic grasslands, influences the abundance of microbial nitrogen-cycling genes and N2O emissions."
+  },
+  {
+    "sent_id": "text77.4",
+    "doc_id": "text77",
+    "entity": "NPK",
+    "entity_label": "ORG",
+    "entity_sent": "Therefore, our study was conducted on an acidic semi-natural grassland, where the soil was subjected to chemical fertilizer: P (superphosphate), K (potassium sulfate), PK, nitrogen (ammonium nitrate), NPK, PK+nitrogen (PK applied in spring and nitrogen applied once in summer) over 65 years."
+  },
+  {
+    "sent_id": "text77.4",
+    "doc_id": "text77",
+    "entity": "spring",
+    "entity_label": "DATE",
+    "entity_sent": "Therefore, our study was conducted on an acidic semi-natural grassland, where the soil was subjected to chemical fertilizer: P (superphosphate), K (potassium sulfate), PK, nitrogen (ammonium nitrate), NPK, PK+nitrogen (PK applied in spring and nitrogen applied once in summer) over 65 years."
+  },
+  {
+    "sent_id": "text77.4",
+    "doc_id": "text77",
+    "entity": "summer",
+    "entity_label": "DATE",
+    "entity_sent": "Therefore, our study was conducted on an acidic semi-natural grassland, where the soil was subjected to chemical fertilizer: P (superphosphate), K (potassium sulfate), PK, nitrogen (ammonium nitrate), NPK, PK+nitrogen (PK applied in spring and nitrogen applied once in summer) over 65 years."
+  },
+  {
+    "sent_id": "text77.4",
+    "doc_id": "text77",
+    "entity": "65 years",
+    "entity_label": "DATE",
+    "entity_sent": "Therefore, our study was conducted on an acidic semi-natural grassland, where the soil was subjected to chemical fertilizer: P (superphosphate), K (potassium sulfate), PK, nitrogen (ammonium nitrate), NPK, PK+nitrogen (PK applied in spring and nitrogen applied once in summer) over 65 years."
+  },
+  {
+    "sent_id": "text77.5",
+    "doc_id": "text77",
+    "entity": "nirK",
+    "entity_label": "NORP",
+    "entity_sent": "Gene abundances associated with the nitrogen-cycle (nifH, amoA, nirK, nirS, nosZ, and nrfA) were quantified at seven different time points throughout the year considering the temporal effect caused by fertilizer application."
+  },
+  {
+    "sent_id": "text77.5",
+    "doc_id": "text77",
+    "entity": "seven",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Gene abundances associated with the nitrogen-cycle (nifH, amoA, nirK, nirS, nosZ, and nrfA) were quantified at seven different time points throughout the year considering the temporal effect caused by fertilizer application."
+  },
+  {
+    "sent_id": "text77.5",
+    "doc_id": "text77",
+    "entity": "the year",
+    "entity_label": "DATE",
+    "entity_sent": "Gene abundances associated with the nitrogen-cycle (nifH, amoA, nirK, nirS, nosZ, and nrfA) were quantified at seven different time points throughout the year considering the temporal effect caused by fertilizer application."
+  },
+  {
+    "sent_id": "text79.11",
+    "doc_id": "text79",
+    "entity": "Africa",
+    "entity_label": "LOC",
+    "entity_sent": "Even when bacterial abundances were decreased in the managed soils, nitrifiers' relative abundance and diversity increased in our experiment, suggesting the possible alteration of the nitrogen cycle in managed soils in sub-Saharan Africa."
+  },
+  {
+    "sent_id": "text82.1",
+    "doc_id": "text82",
+    "entity": "Secale",
+    "entity_label": "PRODUCT",
+    "entity_sent": "The nitrogen contribution of rye (Secale cereale L.) to tomato production may increase when grown and applied with hairy vetch (Vicia villosa R.) to the soil."
+  },
+  {
+    "sent_id": "text82.1",
+    "doc_id": "text82",
+    "entity": "Vicia villosa R",
+    "entity_label": "PERSON",
+    "entity_sent": "The nitrogen contribution of rye (Secale cereale L.) to tomato production may increase when grown and applied with hairy vetch (Vicia villosa R.) to the soil."
+  },
+  {
+    "sent_id": "text82.2",
+    "doc_id": "text82",
+    "entity": "15N",
+    "entity_label": "CARDINAL",
+    "entity_sent": "To examine the uptake and recovery efficiency by tomatoes and retention in the soil of nitrogen derived from 15N-labeled rye applied as a monoculture and biculture with hairy vetch, a Wagner pot examination was conducted under plastic high tunnel conditions in Sapporo, Japan."
+  },
+  {
+    "sent_id": "text82.2",
+    "doc_id": "text82",
+    "entity": "Wagner",
+    "entity_label": "ORG",
+    "entity_sent": "To examine the uptake and recovery efficiency by tomatoes and retention in the soil of nitrogen derived from 15N-labeled rye applied as a monoculture and biculture with hairy vetch, a Wagner pot examination was conducted under plastic high tunnel conditions in Sapporo, Japan."
+  },
+  {
+    "sent_id": "text82.2",
+    "doc_id": "text82",
+    "entity": "Sapporo",
+    "entity_label": "GPE",
+    "entity_sent": "To examine the uptake and recovery efficiency by tomatoes and retention in the soil of nitrogen derived from 15N-labeled rye applied as a monoculture and biculture with hairy vetch, a Wagner pot examination was conducted under plastic high tunnel conditions in Sapporo, Japan."
+  },
+  {
+    "sent_id": "text82.2",
+    "doc_id": "text82",
+    "entity": "Japan",
+    "entity_label": "GPE",
+    "entity_sent": "To examine the uptake and recovery efficiency by tomatoes and retention in the soil of nitrogen derived from 15N-labeled rye applied as a monoculture and biculture with hairy vetch, a Wagner pot examination was conducted under plastic high tunnel conditions in Sapporo, Japan."
+  },
+  {
+    "sent_id": "text82.3",
+    "doc_id": "text82",
+    "entity": "between 4 and 8 weeks",
+    "entity_label": "DATE",
+    "entity_sent": "Irrespective of cover crop residue management, the peak of rye-derived nitrogen uptake occurred between 4 and 8 weeks after transplanting and ceased between 8 and 12 weeks after transplanting."
+  },
+  {
+    "sent_id": "text82.3",
+    "doc_id": "text82",
+    "entity": "between 8 and 12 weeks",
+    "entity_label": "DATE",
+    "entity_sent": "Irrespective of cover crop residue management, the peak of rye-derived nitrogen uptake occurred between 4 and 8 weeks after transplanting and ceased between 8 and 12 weeks after transplanting."
+  },
+  {
+    "sent_id": "text82.4",
+    "doc_id": "text82",
+    "entity": "58.3%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Rye-derived nitrogen uptake by tomatoes (shoot + fruit) was 58.3% greater in rye monoculture treatment than in the biculture of hairy vetch and rye treatment because of higher rye-derived nitrogen input, whereas rye-derived nitrogen recovery was greater in the biculture treatment (34.0%) than in monoculture treatment (26.9%)."
+  },
+  {
+    "sent_id": "text82.4",
+    "doc_id": "text82",
+    "entity": "34.0%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Rye-derived nitrogen uptake by tomatoes (shoot + fruit) was 58.3% greater in rye monoculture treatment than in the biculture of hairy vetch and rye treatment because of higher rye-derived nitrogen input, whereas rye-derived nitrogen recovery was greater in the biculture treatment (34.0%) than in monoculture treatment (26.9%)."
+  },
+  {
+    "sent_id": "text82.4",
+    "doc_id": "text82",
+    "entity": "26.9%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Rye-derived nitrogen uptake by tomatoes (shoot + fruit) was 58.3% greater in rye monoculture treatment than in the biculture of hairy vetch and rye treatment because of higher rye-derived nitrogen input, whereas rye-derived nitrogen recovery was greater in the biculture treatment (34.0%) than in monoculture treatment (26.9%)."
+  },
+  {
+    "sent_id": "text82.5",
+    "doc_id": "text82",
+    "entity": "47.0%",
+    "entity_label": "PERCENT",
+    "entity_sent": "The soil retained 47.0% and 52.5% of the rye-derived nitrogen input in the biculture (972 mg N/pot) and rye monoculture (1943 mg N/pot) treatments, respectively."
+  },
+  {
+    "sent_id": "text82.5",
+    "doc_id": "text82",
+    "entity": "52.5%",
+    "entity_label": "PERCENT",
+    "entity_sent": "The soil retained 47.0% and 52.5% of the rye-derived nitrogen input in the biculture (972 mg N/pot) and rye monoculture (1943 mg N/pot) treatments, respectively."
+  },
+  {
+    "sent_id": "text82.5",
+    "doc_id": "text82",
+    "entity": "972",
+    "entity_label": "CARDINAL",
+    "entity_sent": "The soil retained 47.0% and 52.5% of the rye-derived nitrogen input in the biculture (972 mg N/pot) and rye monoculture (1943 mg N/pot) treatments, respectively."
+  },
+  {
+    "sent_id": "text82.5",
+    "doc_id": "text82",
+    "entity": "1943",
+    "entity_label": "DATE",
+    "entity_sent": "The soil retained 47.0% and 52.5% of the rye-derived nitrogen input in the biculture (972 mg N/pot) and rye monoculture (1943 mg N/pot) treatments, respectively."
+  },
+  {
+    "sent_id": "text82.6",
+    "doc_id": "text82",
+    "entity": "19.0%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Rye-derived nitrogen stored in the roots and possibly lost was estimated at 19.0% and 20.6% of the rye-derived nitrogen input in the biculture and monoculture treatments, respectively."
+  },
+  {
+    "sent_id": "text82.6",
+    "doc_id": "text82",
+    "entity": "20.6%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Rye-derived nitrogen stored in the roots and possibly lost was estimated at 19.0% and 20.6% of the rye-derived nitrogen input in the biculture and monoculture treatments, respectively."
+  },
+  {
+    "sent_id": "text82.7",
+    "doc_id": "text82",
+    "entity": "Hairy",
+    "entity_label": "PERSON",
+    "entity_sent": "Hairy vetch in the biculture treatment contributed 46.2% more nitrogen to tomato production than rye, and the hairy vetch nitrogen contribution was more significant during the late period (4-8 weeks after transplanting) than the early period (0-4 weeks after transplanting) of tomato cultivation."
+  },
+  {
+    "sent_id": "text82.7",
+    "doc_id": "text82",
+    "entity": "46.2%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Hairy vetch in the biculture treatment contributed 46.2% more nitrogen to tomato production than rye, and the hairy vetch nitrogen contribution was more significant during the late period (4-8 weeks after transplanting) than the early period (0-4 weeks after transplanting) of tomato cultivation."
+  },
+  {
+    "sent_id": "text82.7",
+    "doc_id": "text82",
+    "entity": "the late period",
+    "entity_label": "DATE",
+    "entity_sent": "Hairy vetch in the biculture treatment contributed 46.2% more nitrogen to tomato production than rye, and the hairy vetch nitrogen contribution was more significant during the late period (4-8 weeks after transplanting) than the early period (0-4 weeks after transplanting) of tomato cultivation."
+  },
+  {
+    "sent_id": "text82.7",
+    "doc_id": "text82",
+    "entity": "4-8 weeks",
+    "entity_label": "DATE",
+    "entity_sent": "Hairy vetch in the biculture treatment contributed 46.2% more nitrogen to tomato production than rye, and the hairy vetch nitrogen contribution was more significant during the late period (4-8 weeks after transplanting) than the early period (0-4 weeks after transplanting) of tomato cultivation."
+  },
+  {
+    "sent_id": "text82.7",
+    "doc_id": "text82",
+    "entity": "0-4 weeks",
+    "entity_label": "DATE",
+    "entity_sent": "Hairy vetch in the biculture treatment contributed 46.2% more nitrogen to tomato production than rye, and the hairy vetch nitrogen contribution was more significant during the late period (4-8 weeks after transplanting) than the early period (0-4 weeks after transplanting) of tomato cultivation."
+  },
+  {
+    "sent_id": "text83.2",
+    "doc_id": "text83",
+    "entity": "two",
+    "entity_label": "CARDINAL",
+    "entity_sent": "We conducted an incubation experiment to investigate the effect of two different epigeic earthworms (M. hilgendorfi and E. fetida) on carbon and nitrogen concentrations and related enzyme activities in agricultural soils with added barley residues (ground barley powder)."
+  },
+  {
+    "sent_id": "text83.4",
+    "doc_id": "text83",
+    "entity": "32 days",
+    "entity_label": "DATE",
+    "entity_sent": "After 32 days incubation, we measured soil pH, inorganic nitrogen, microbial biomass carbon, water or hot-water soluble carbon, and soil enzyme activities."
+  },
+  {
+    "sent_id": "text83.7",
+    "doc_id": "text83",
+    "entity": "2.9 g kg-1",
+    "entity_label": "QUANTITY",
+    "entity_sent": "However, M. hilgendorfi had a potential to accumulate microbial biomass carbon (2.9 g kg-1 soil) and nitrate-nitrogen (39 mg kg-1 soil), compared to E. fetida (2.5 g kg-1 soil and 14 mg kg-1 soil, respectively)."
+  },
+  {
+    "sent_id": "text83.7",
+    "doc_id": "text83",
+    "entity": "39",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, M. hilgendorfi had a potential to accumulate microbial biomass carbon (2.9 g kg-1 soil) and nitrate-nitrogen (39 mg kg-1 soil), compared to E. fetida (2.5 g kg-1 soil and 14 mg kg-1 soil, respectively)."
+  },
+  {
+    "sent_id": "text83.7",
+    "doc_id": "text83",
+    "entity": "2.5",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, M. hilgendorfi had a potential to accumulate microbial biomass carbon (2.9 g kg-1 soil) and nitrate-nitrogen (39 mg kg-1 soil), compared to E. fetida (2.5 g kg-1 soil and 14 mg kg-1 soil, respectively)."
+  },
+  {
+    "sent_id": "text83.7",
+    "doc_id": "text83",
+    "entity": "14",
+    "entity_label": "CARDINAL",
+    "entity_sent": "However, M. hilgendorfi had a potential to accumulate microbial biomass carbon (2.9 g kg-1 soil) and nitrate-nitrogen (39 mg kg-1 soil), compared to E. fetida (2.5 g kg-1 soil and 14 mg kg-1 soil, respectively)."
+  },
+  {
+    "sent_id": "text83.8",
+    "doc_id": "text83",
+    "entity": "earthworm",
+    "entity_label": "PERSON",
+    "entity_sent": "In conclusion, the interaction between soil microbes and earthworm is influenced by earthworm species, consequently influencing the soil carbon and nitrogen dynamics."
+  },
+  {
+    "sent_id": "text85.12",
+    "doc_id": "text85",
+    "entity": "Africa",
+    "entity_label": "LOC",
+    "entity_sent": "These insights are fundamental for understanding soil nitrogen depletion due to microbial changes under farming and are crucial for developing sustainable land-use practices in sub-Saharan Africa."
+  },
+  {
+    "sent_id": "text86.1",
+    "doc_id": "text86",
+    "entity": "two",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Biological nitrogen fixation by nitrogenase is often assumed to rely on molybdenum as an enzymatic cofactor, despite molybdenum scarcity in terrestrial ecosystems relative to vanadium and iron, two alternative cofactors."
+  },
+  {
+    "sent_id": "text86.2",
+    "doc_id": "text86",
+    "entity": "American",
+    "entity_label": "NORP",
+    "entity_sent": "Findings that cyanolichens across northeastern American boreal forests can rely substantially on vanadium nitrogenase for biological nitrogen fixation suggest that vanadium nitrogenase is used by other cryptogams, which collectively contribute a large share of terrestrial biological nitrogen fixation."
+  },
+  {
+    "sent_id": "text86.5",
+    "doc_id": "text86",
+    "entity": "Vanadium",
+    "entity_label": "ORG",
+    "entity_sent": "Vanadium nitrogenase is regulated by molybdenum content and nitrogen fixation rate, a marker of nitrogen demand."
+  },
+  {
+    "sent_id": "text86.6",
+    "doc_id": "text86",
+    "entity": "40%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Extrapolations based on nutrient deposition suggest hotspots for vanadium nitrogenase activity at higher latitudes and nonsignificant contributions in urbanized areas (>40% and <10% sample biological nitrogen fixation, respectively) and a likely decrease in sample-specific activities by 30% relative to preindustrial times."
+  },
+  {
+    "sent_id": "text86.6",
+    "doc_id": "text86",
+    "entity": "10%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Extrapolations based on nutrient deposition suggest hotspots for vanadium nitrogenase activity at higher latitudes and nonsignificant contributions in urbanized areas (>40% and <10% sample biological nitrogen fixation, respectively) and a likely decrease in sample-specific activities by 30% relative to preindustrial times."
+  },
+  {
+    "sent_id": "text86.6",
+    "doc_id": "text86",
+    "entity": "30%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Extrapolations based on nutrient deposition suggest hotspots for vanadium nitrogenase activity at higher latitudes and nonsignificant contributions in urbanized areas (>40% and <10% sample biological nitrogen fixation, respectively) and a likely decrease in sample-specific activities by 30% relative to preindustrial times."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "107%-121%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "2,350%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "520%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "K+/Ca2+/Mg2+",
+    "entity_label": "DATE",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "50%-391%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text87.6",
+    "doc_id": "text87",
+    "entity": "450%-600%",
+    "entity_label": "PERCENT",
+    "entity_sent": "Relative to the control, soil pH increased in wood ash/wood ash+rock phosphate by 107%-121%; the highest relative increases in total N were in wood ash+rock phosphate (2,350%), available phosphorus in wood ash+single superphosphate (520%), and K+/Ca2+/Mg2+ and base saturation in wood ash (50%-391%), with highest nitrogen-phosphorus-potassium uptake from wood ash+rock phosphate (450%-600%)."
+  },
+  {
+    "sent_id": "text88.4",
+    "doc_id": "text88",
+    "entity": "Twelve",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Twelve soil samples were taken from various places within a 2.3 ha paddock in September and were analyzed for nitrification and denitrification potentials, inorganic-nitrogen, total carbon and nitrogen, carbon/nitrogen ratio, soil pH and moisture contents."
+  },
+  {
+    "sent_id": "text88.4",
+    "doc_id": "text88",
+    "entity": "2.3",
+    "entity_label": "CARDINAL",
+    "entity_sent": "Twelve soil samples were taken from various places within a 2.3 ha paddock in September and were analyzed for nitrification and denitrification potentials, inorganic-nitrogen, total carbon and nitrogen, carbon/nitrogen ratio, soil pH and moisture contents."
+  },
+  {
+    "sent_id": "text88.4",
+    "doc_id": "text88",
+    "entity": "September",
+    "entity_label": "DATE",
+    "entity_sent": "Twelve soil samples were taken from various places within a 2.3 ha paddock in September and were analyzed for nitrification and denitrification potentials, inorganic-nitrogen, total carbon and nitrogen, carbon/nitrogen ratio, soil pH and moisture contents."
+  }
+]

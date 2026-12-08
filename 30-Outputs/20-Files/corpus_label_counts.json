@@ -1,0 +1,19 @@
+{
+  "CARDINAL": 264,
+  "DATE": 126,
+  "PERSON": 126,
+  "GPE": 107,
+  "ORG": 96,
+  "PERCENT": 67,
+  "LOC": 33,
+  "QUANTITY": 27,
+  "PRODUCT": 21,
+  "ORDINAL": 13,
+  "NORP": 12,
+  "WORK_OF_ART": 4,
+  "FAC": 4,
+  "TIME": 2,
+  "EVENT": 1,
+  "MONEY": 1,
+  "LAW": 1
+}

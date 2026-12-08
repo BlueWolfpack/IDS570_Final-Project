@@ -1,0 +1,212 @@
+[
+  {
+    "direction": "ecological",
+    "feature": "organ",
+    "coef": -0.8254,
+    "example": "organic",
+    "label": "organ (organic)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "ph",
+    "coef": -0.6742,
+    "example": "ph",
+    "label": "ph"
+  },
+  {
+    "direction": "ecological",
+    "feature": "abund",
+    "coef": -0.6645,
+    "example": "abundance",
+    "label": "abund (abundance)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "mycorrhiz",
+    "coef": -0.5876,
+    "example": "mycorrhizal",
+    "label": "mycorrhiz (mycorrhizal)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "forest",
+    "coef": -0.573,
+    "example": "forests",
+    "label": "forest (forests)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "canopi",
+    "coef": -0.5689,
+    "example": "canopy",
+    "label": "canopi (canopy)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "provid",
+    "coef": -0.5498,
+    "example": "provide",
+    "label": "provid (provide)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "interact",
+    "coef": -0.5371,
+    "example": "interaction",
+    "label": "interact (interaction)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "rate",
+    "coef": -0.509,
+    "example": "rate",
+    "label": "rate"
+  },
+  {
+    "direction": "ecological",
+    "feature": "determin",
+    "coef": -0.5072,
+    "example": "determinant",
+    "label": "determin (determinant)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "molybdenum",
+    "coef": -0.5065,
+    "example": "molybdenum",
+    "label": "molybdenum"
+  },
+  {
+    "direction": "ecological",
+    "feature": "gene",
+    "coef": -0.4835,
+    "example": "genes",
+    "label": "gene (genes)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "ectomycorrhiz",
+    "coef": -0.4828,
+    "example": "ectomycorrhizal",
+    "label": "ectomycorrhiz (ectomycorrhizal)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "prokaryot",
+    "coef": -0.4804,
+    "example": "prokaryotic",
+    "label": "prokaryot (prokaryotic)"
+  },
+  {
+    "direction": "ecological",
+    "feature": "control",
+    "coef": -0.479,
+    "example": "controlled",
+    "label": "control (controlled)"
+  },
+  {
+    "direction": "management",
+    "feature": "carbon",
+    "coef": 0.432,
+    "example": "carbon",
+    "label": "carbon"
+  },
+  {
+    "direction": "management",
+    "feature": "rye",
+    "coef": 0.4333,
+    "example": "rye",
+    "label": "rye"
+  },
+  {
+    "direction": "management",
+    "feature": "respir",
+    "coef": 0.451,
+    "example": "respiration",
+    "label": "respir (respiration)"
+  },
+  {
+    "direction": "management",
+    "feature": "also",
+    "coef": 0.4964,
+    "example": "also",
+    "label": "also"
+  },
+  {
+    "direction": "management",
+    "feature": "effect",
+    "coef": 0.5024,
+    "example": "effects",
+    "label": "effect (effects)"
+  },
+  {
+    "direction": "management",
+    "feature": "dairi",
+    "coef": 0.5198,
+    "example": "dairy",
+    "label": "dairi (dairy)"
+  },
+  {
+    "direction": "management",
+    "feature": "releas",
+    "coef": 0.5504,
+    "example": "release",
+    "label": "releas (release)"
+  },
+  {
+    "direction": "management",
+    "feature": "hairy_vetch",
+    "coef": 0.5564,
+    "example": "hairy_vetch",
+    "label": "hairy_vetch"
+  },
+  {
+    "direction": "management",
+    "feature": "chemic",
+    "coef": 0.5592,
+    "example": "chemical",
+    "label": "chemic (chemical)"
+  },
+  {
+    "direction": "management",
+    "feature": "thus",
+    "coef": 0.5807,
+    "example": "thus",
+    "label": "thus"
+  },
+  {
+    "direction": "management",
+    "feature": "import",
+    "coef": 0.584,
+    "example": "important",
+    "label": "import (important)"
+  },
+  {
+    "direction": "management",
+    "feature": "reduc",
+    "coef": 0.601,
+    "example": "reduce",
+    "label": "reduc (reduce)"
+  },
+  {
+    "direction": "management",
+    "feature": "farm",
+    "coef": 0.6551,
+    "example": "farms",
+    "label": "farm (farms)"
+  },
+  {
+    "direction": "management",
+    "feature": "lettuc",
+    "coef": 0.6619,
+    "example": "lettuce",
+    "label": "lettuc (lettuce)"
+  },
+  {
+    "direction": "management",
+    "feature": "agricultur",
+    "coef": 0.6945,
+    "example": "agricultural",
+    "label": "agricultur (agricultural)"
+  }
+]

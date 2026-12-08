@@ -1,0 +1,120 @@
+{
+  "China": [
+    {
+      "sent_id": "text1.1",
+      "title": "The Impacts of Soil Fertility and Salinity on Soil Nitrogen Dynamics Mediated by the Soil Microbial Community Beneath the Halophytic Shrub Tamarisk",
+      "sentence": "Nitrogen is one of the most common limiting nutrients for primary production in terrestrial ecosystems."
+    },
+    {
+      "sent_id": "text1.2",
+      "title": "The Impacts of Soil Fertility and Salinity on Soil Nitrogen Dynamics Mediated by the Soil Microbial Community Beneath the Halophytic Shrub Tamarisk",
+      "sentence": "Soil microbes transform organic nitrogen into inorganic nitrogen, which is available to plants, but soil microbe activity in drylands is sometimes critically suppressed by environmental factors, such as low soil substrate availability or high salinity."
+    },
+    {
+      "sent_id": "text1.4",
+      "title": "The Impacts of Soil Fertility and Salinity on Soil Nitrogen Dynamics Mediated by the Soil Microbial Community Beneath the Halophytic Shrub Tamarisk",
+      "sentence": "To elucidate the effects of tamarisks on the soil microbial community, and thus nitrogen dynamics, by creating \"islands of fertility\" and \"islands of salinity,\" we collected soil samples from under tamarisk crowns and adjacent barren areas at three habitats in the summer and fall."
+    }
+  ],
+  "Japan": [
+    {
+      "sent_id": "text9.9",
+      "title": "Bacterial communities and soil properties influencing dung decomposition and gas emissions among Japanese dairy farms",
+      "sentence": "The results showed a positive correlation between soil carbon, nitrogen, and cation exchange capacity to carbon dioxide emissions."
+    },
+    {
+      "sent_id": "text10.2",
+      "title": "Nitrogen Availability and Microbial Communities of Canopy Soils in a Large Cercidiphyllum japonicum Tree of a Cool-Temperate Old Growth Forest",
+      "sentence": "However, because of the less accessibility to canopy soils, there is insufficient knowledge on how canopy soils produce available nitrogen for canopy plants through the activity of canopy soil microbes."
+    },
+    {
+      "sent_id": "text10.3",
+      "title": "Nitrogen Availability and Microbial Communities of Canopy Soils in a Large Cercidiphyllum japonicum Tree of a Cool-Temperate Old Growth Forest",
+      "sentence": "Canopy soils usually have different soil properties from ground soils, so we hypothesized that canopy soils would have unique microbial communities compared to ground soils, but still provide available nitrogen for canopy plants."
+    }
+  ],
+  "Arctic (region)": [
+    {
+      "sent_id": "text33.5",
+      "title": "Soil bacterial community and functional shifts in response to altered snowpack in moist acidic tundra of northern Alaska",
+      "sentence": "Soil physical properties (temperature, moisture, active layer thaw depth) were measured, and samples were analysed for carbon concentration, nitrogen concentration, and pH."
+    },
+    {
+      "sent_id": "text33.8",
+      "title": "Soil bacterial community and functional shifts in response to altered snowpack in moist acidic tundra of northern Alaska",
+      "sentence": "All six phyla correlated with at least one of the soil chemical properties (% carbon, % nitrogen, carbon : nitrogen, pH); however, a single predictor was not identified, suggesting that each bacterial phylum responds differently to soil characteristics."
+    }
+  ],
+  "North America (region)": [
+    {
+      "sent_id": "text34.6",
+      "title": "Evidence of Ash Tree (Fraxinus spp.) Specific Associations with Soil Bacterial Community Structure and Functional Capacity",
+      "sentence": "Functional genes required for sulfur cycling, phosphorus cycling, and carbohydrate metabolism (specifically those which breakdown complex sugars to glucose) were estimated to be more abundant in non-ash plots, while nitrogen cycling gene abundance did not differ."
+    }
+  ],
+  "USA": [
+    {
+      "sent_id": "text34.6",
+      "title": "Evidence of Ash Tree (Fraxinus spp.) Specific Associations with Soil Bacterial Community Structure and Functional Capacity",
+      "sentence": "Functional genes required for sulfur cycling, phosphorus cycling, and carbohydrate metabolism (specifically those which breakdown complex sugars to glucose) were estimated to be more abundant in non-ash plots, while nitrogen cycling gene abundance did not differ."
+    }
+  ],
+  "Zambia": [
+    {
+      "sent_id": "text47.3",
+      "title": "Lead, zinc and cadmium accumulation, and associated health risks, in maize grown near the kabwe mine in Zambia in response to organic and inorganic soil amendments",
+      "sentence": "This study assessed the potential of chicken manure, triple superphosphate and a blended fertilizer (consisting of Nitrogen, Phosphorous and Potassium fertilizer and composted chicken manure) to reduce lead, zinc and cadmium in soils and their accumulation in maize grown near the Kabwe mine."
+    },
+    {
+      "sent_id": "text79.11",
+      "title": "Changes in soil prokaryotic diversity in response to land-use changes in Sub-Saharan Africa",
+      "sentence": "Even when bacterial abundances were decreased in the managed soils, nitrifiers' relative abundance and diversity increased in our experiment, suggesting the possible alteration of the nitrogen cycle in managed soils in sub-Saharan Africa."
+    },
+    {
+      "sent_id": "text85.2",
+      "title": "Differential Responses of Soil Ammonia-oxidizing Bacterial and Archaeal Communities to Land-use Changes in Zambia",
+      "sentence": "While soil microbial nitrification supplies available nitrogen, excessive nitrification leads to nitrogen loss."
+    }
+  ],
+  "Netherlands": [
+    {
+      "sent_id": "text61.2",
+      "title": "Liming enhances the abundance and stability of nitrogen-cycling microbes: the buffering effect of long-term lime application",
+      "sentence": "Liming effectively improves soil pH, plant productivity, and soil physicochemical properties, but the long-term impact of acidity control by liming on key microbial nitrogen-cycling genes in semi-natural grasslands is unknown."
+    },
+    {
+      "sent_id": "text61.3",
+      "title": "Liming enhances the abundance and stability of nitrogen-cycling microbes: the buffering effect of long-term lime application",
+      "sentence": "We investigated the effect of 65 years of liming on nitrogen-cycling processes in the limed and control plots of the Ossekampen long-term grassland experiment in the Netherlands."
+    },
+    {
+      "sent_id": "text61.5",
+      "title": "Liming enhances the abundance and stability of nitrogen-cycling microbes: the buffering effect of long-term lime application",
+      "sentence": "Soil sampling and nitrous oxide emission measurements were conducted three times in spring and four times in summer, and quantitative real-time PCR was performed to determine the absolute abundances of nitrogen-cycling genes, including ammonia-oxidation (amoA-AOB, amoA-AOA, amoA-comammox), denitrification (nirS, nirK, nosZ), nitrate ammonification (nrfA), and nitrogen-fixation (nifH) genes."
+    }
+  ],
+  "Africa (region)": [
+    {
+      "sent_id": "text68.7",
+      "title": "Agricultural land use induces broader homogenization of soil microbial functional composition than taxonomic composition in sub-Saharan Africa",
+      "sentence": "Furthermore, environmental factors (soil pH, carbon, nitrogen, and moisture) were predominantly related to within-site homogeneity, whereas farming itself was a significant contributor to across-site homogeneity, indicating an overriding influence of farming compared to environmental variations."
+    },
+    {
+      "sent_id": "text79.11",
+      "title": "Changes in soil prokaryotic diversity in response to land-use changes in Sub-Saharan Africa",
+      "sentence": "Even when bacterial abundances were decreased in the managed soils, nitrifiers' relative abundance and diversity increased in our experiment, suggesting the possible alteration of the nitrogen cycle in managed soils in sub-Saharan Africa."
+    },
+    {
+      "sent_id": "text85.2",
+      "title": "Differential Responses of Soil Ammonia-oxidizing Bacterial and Archaeal Communities to Land-use Changes in Zambia",
+      "sentence": "While soil microbial nitrification supplies available nitrogen, excessive nitrification leads to nitrogen loss."
+    }
+  ],
+  "Kenya": [
+    {
+      "sent_id": "text68.7",
+      "title": "Agricultural land use induces broader homogenization of soil microbial functional composition than taxonomic composition in sub-Saharan Africa",
+      "sentence": "Furthermore, environmental factors (soil pH, carbon, nitrogen, and moisture) were predominantly related to within-site homogeneity, whereas farming itself was a significant contributor to across-site homogeneity, indicating an overriding influence of farming compared to environmental variations."
+    }
+  ]
+}

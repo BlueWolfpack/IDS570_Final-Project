@@ -1,1 +1,6 @@
 ~$*
+.Rhistory
+__pycache__/
+.venv
+.env
+testing.py

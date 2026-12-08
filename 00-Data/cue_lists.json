@@ -1,0 +1,10 @@
+{
+  "ecological": ["availab*", "uptake", "acqui*", "nutrient*", "limit*", "supply", "supplie*",
+                 "demand", "recover*", "immobili*", "mineraliz*", "nitrification", "denitrif*",
+                 "nitrogen-cycling", "cycling", "cycle", "transformation*", "fixation", "fixing",
+                 "ammonia-oxidi*"],
+  "management": ["loss*", "lost", "leach*", "emission*", "emitted", "surplus*", "pollut*",
+                 "fertili*", "application*", "applied", "manure*", "residue*", "legume*",
+                 "input", "inputs", "amendment*"],
+  "management_phrases": ["nitrous oxide", "environmental risk*", "cover crop*", "use efficiency"]
+}

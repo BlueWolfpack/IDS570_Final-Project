@@ -1,0 +1,20 @@
+[
+  {
+    "Method":"TF-IDF",
+    "Within ecological":0.063,
+    "Within management":0.07,
+    "Ecological vs management":0.049,
+    "Separation (within - between)":0.017,
+    "Separation in SDs":0.36,
+    "Mean of all pairs":0.056
+  },
+  {
+    "Method":"BERT",
+    "Within ecological":0.47,
+    "Within management":0.456,
+    "Ecological vs management":0.408,
+    "Separation (within - between)":0.055,
+    "Separation in SDs":0.47,
+    "Mean of all pairs":0.443
+  }
+]

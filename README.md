@@ -1,5 +1,7 @@
 # IDS570_Final-Project
 
+see `SETUP.md` to reproduce the analysis.
+
 ## Step 0 — Literature Review
 
 Write a **1-page literature review** using **3–5 sources**. Use Ehrmann et al., “Named Entity Recognition and Classification in Historical Documents” (Section 2.3) as a good example of a short
@@ -157,13 +159,109 @@ For this section I will look into how "nitrogen" is researched in different loca
 
 ### Interpretation
 
-- Is the concept associated with specific people, institutions, or places? If you were focusing on, for example, ORG, what specific ORG’s are helpful in understanding your concept? 
+The two places with the highest mention of "nitrogen" in this corpus are Japan (34 uses across 8 abstracts) and China (13 uses across 2 abstracts). In Japan, references to nitrogen are often in sentences associated with research and management on dairy farms, rice paddies, and with cover crops. 
+
+> Therefore, this study aimed to evaluate the nitrogen surplus and use efficiency, focusing mainly on the community-based dairy farming system, as described above.
+
+In China, nitrogen is often associated with it's ecological role as a limiting nutrient.
+
+> Nitrogen is one of the most common limiting nutrients for primary production in terrestrial ecosystems.
+
+Other notable mentions include the Norwegian Ossekampen grassland experiment on nigrogen-cycling genes and lead-contaminated soils in Kabwe, Africa.
+
+| Region | Sentences | Ecological | Management | Mixed | No cue |
+|-------:|----------:|-----------:|-----------:|------:|-------:|
+| Japan | 34 | 9 | 17 | 4 | 4 |
+| China | 13 | 8 | 1 | 0 | 4 |
+| Netherlands | 5 | 3 | 0 | 2 | 0 |
+| Zambia | 4 | 1 | 1 | 1 | 1 | 
+| Africa (region) | 4 | 1 | 0 | 1 | 2 | 
+| No place named | 106 | 45 | 16 | 24 | 21 |
+
+*Limitations* 
+
+Many tokens were mis-identified as places. Most of them were types of bacteria.
+
+Other NER attribbutes were misslabeled. Examples include:
+
+| Term | Label | What it actually is |
+|-----:|------:|--------------------:|
+| ectomycorrhizal fungi | PERSON | type of fungi |
+| Andosol | PERSON/DATE | soil from volcanic ash |
+| 16S rRNA region | DATE | gene |
+| K+/Ca2+/Mg2+ | DATE | cations |
+| more than 400 million years | MONEY | DATE |
+| mycorrhizal fungi | PERSON | type of fungi |
+| https://github | TIME | portion of a URL |
+
+(It's actually quite funny to me. I recommend looking through `30-Outputs/20-Files/corpus_entity_counts.json`)
+
+The counts for abstracts that contain "nitrogen are found in `30-Outputs/20-Files/nitrogen_entity_counts.json`.  
+
+There are 905 entities across all abstracts, with 164 in abstracts with the "nitrogen" label.
+
+## Step 3 — Contextual Meaning with BERT 
+
+We are using BERY to analyze the contextual variation of the concept of nitrogen using SciBERT, k-means clustering and the associated PCA plot.
+
+### Methods
+
+We use the similarity comparison analyzing TF-IDF, BERT, and sciBERT (BERT that has been trained in the science domain).
+
+### Required Outputs
+
+The k-means score suggested that k=2 is the best choice. There is not a clear distinction between the two clusters on the PCA plot. Furthermore, there does not appear to be any clustering of the cue labels. Additionally, the cosine similarity between the average ecological and management vectors is 0.99!
+
+While the plots do not provide a strong indication of two cluster, the clusters do have their own characteric usage of nitrogen.
+
+**Cluster 0:**
+
+Nitrogen is used in relation to cycles and processes.
+
+Sentence: Therefore, the biculture may change the nitrogen release pattern from both hairy vetch and rye, with the cover crops releasing high amounts of nitrogen in both the early and late periods of tomato cultivation.
+
+**Cluster 1:**
+
+Nitrogen is a component of the soil. Nitrogen is often mentioned alongside other elements such as carbon.
+
+Sentence: We found that inorganic-nitrogen, total carbon and nitrogen, and soil pH were positively correlated to the nitrification potential.
+
+### Interpretation
+
+- Do you observe distinct meanings?
 
 
 
-- Do different entities correspond to different uses of the concept? 
+- How do you interpret the differences between contexts?
 
 
+## Step 4 — Supervised Classification (Logistic Regression) 
 
-- What are the limitations of NER in your corpus? 
+You must build a classifier to distinguish between at least two meanings or uses of your concept.
 
+### Required steps: 
+
+1.	Label a subset of examples using the “weak” labelling we covered in class (label at least 50 examples, and no fewer than 25 per category. Students who want stronger results may consider manual labelling) 
+2.	Train a logistic regression model
+3.	Evaluate performance 
+4.	Apply model to remaining data 
+
+### Interpretation: 
+-	How well does the model distinguish meanings? 
+-	What features seem to drive classification? 
+-	Where does the model fail? 
+
+## Step 5 — Synthesis 
+
+This is the most important part of the project. 
+
+You must develop a central claim that integrates: 
+
+-   NER results 
+-	BERT-based analysis 
+-	classification results 
+-	close reading 
+
+### Core question: 
+
+What meanings of this concept exist in your corpus, and how are they structured?

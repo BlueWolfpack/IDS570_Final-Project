@@ -1,0 +1,27 @@
+| rank|unstemmed       |   n|stemmed       | n_stemmed|
+|----:|:---------------|---:|:-------------|---------:|
+|    1|soil            | 118|soil          |       153|
+|    2|microbial       |  47|microbi       |        47|
+|    3|soils           |  35|carbon        |        34|
+|    4|carbon          |  34|communiti     |        32|
+|    5|hairy_vetch     |  22|abund         |        25|
+|    6|organic         |  21|plant         |        23|
+|    7|community       |  21|effect        |        23|
+|    8|ectomycorrhizal |  21|forest        |        23|
+|    9|mycorrhizal     |  19|hairy_vetch   |        22|
+|   10|fungi           |  17|organ         |        21|
+|   11|rye             |  16|ectomycorrhiz |        21|
+|   12|abundance       |  15|differ        |        19|
+|   13|inorganic       |  14|relat         |        19|
+|   14|higher          |  14|mycorrhiz     |        19|
+|   15|ph              |  14|fungi         |        17|
+|   16|microbes        |  13|increas       |        17|
+|   17|nitrate         |  13|tree          |        17|
+|   18|plant           |  13|rye           |        16|
+|   19|trees           |  13|result        |        15|
+|   20|effects         |  12|microb        |        14|
+|   21|forests         |  12|inorgan       |        14|
+|   22|matter          |  11|higher        |        14|
+|   23|not             |  11|ph            |        14|
+|   24|communities     |  11|nitrat        |        13|
+|   25|forest          |  11|gene          |        13|

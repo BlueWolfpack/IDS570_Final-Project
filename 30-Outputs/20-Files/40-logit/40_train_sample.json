@@ -1,0 +1,492 @@
+[
+  {
+    "sent_id": "text1.2",
+    "doc_id": "text1",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text1.2"
+  },
+  {
+    "sent_id": "text1.4",
+    "doc_id": "text1",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text1.4"
+  },
+  {
+    "sent_id": "text1.6",
+    "doc_id": "text1",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text1.6"
+  },
+  {
+    "sent_id": "text1.8",
+    "doc_id": "text1",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text1.8"
+  },
+  {
+    "sent_id": "text2.6",
+    "doc_id": "text2",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text2.6"
+  },
+  {
+    "sent_id": "text2.7",
+    "doc_id": "text2",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text2.7"
+  },
+  {
+    "sent_id": "text2.10",
+    "doc_id": "text2",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text2.10"
+  },
+  {
+    "sent_id": "text4.4",
+    "doc_id": "text4",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text4.4"
+  },
+  {
+    "sent_id": "text5.6",
+    "doc_id": "text5",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text5.6"
+  },
+  {
+    "sent_id": "text7.1",
+    "doc_id": "text7",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text7.1"
+  },
+  {
+    "sent_id": "text7.2",
+    "doc_id": "text7",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text7.2"
+  },
+  {
+    "sent_id": "text7.9",
+    "doc_id": "text7",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text7.9"
+  },
+  {
+    "sent_id": "text9.9",
+    "doc_id": "text9",
+    "cue_label": "management",
+    "fold": 3,
+    "_row": "text9.9"
+  },
+  {
+    "sent_id": "text10.2",
+    "doc_id": "text10",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text10.2"
+  },
+  {
+    "sent_id": "text10.3",
+    "doc_id": "text10",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text10.3"
+  },
+  {
+    "sent_id": "text10.5",
+    "doc_id": "text10",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text10.5"
+  },
+  {
+    "sent_id": "text10.7",
+    "doc_id": "text10",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text10.7"
+  },
+  {
+    "sent_id": "text20.1",
+    "doc_id": "text20",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text20.1"
+  },
+  {
+    "sent_id": "text20.2",
+    "doc_id": "text20",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text20.2"
+  },
+  {
+    "sent_id": "text20.3",
+    "doc_id": "text20",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text20.3"
+  },
+  {
+    "sent_id": "text20.4",
+    "doc_id": "text20",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text20.4"
+  },
+  {
+    "sent_id": "text20.8",
+    "doc_id": "text20",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text20.8"
+  },
+  {
+    "sent_id": "text21.3",
+    "doc_id": "text21",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text21.3"
+  },
+  {
+    "sent_id": "text21.6",
+    "doc_id": "text21",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text21.6"
+  },
+  {
+    "sent_id": "text21.7",
+    "doc_id": "text21",
+    "cue_label": "ecological",
+    "fold": 5,
+    "_row": "text21.7"
+  },
+  {
+    "sent_id": "text23.1",
+    "doc_id": "text23",
+    "cue_label": "ecological",
+    "fold": 3,
+    "_row": "text23.1"
+  },
+  {
+    "sent_id": "text23.4",
+    "doc_id": "text23",
+    "cue_label": "ecological",
+    "fold": 3,
+    "_row": "text23.4"
+  },
+  {
+    "sent_id": "text23.5",
+    "doc_id": "text23",
+    "cue_label": "ecological",
+    "fold": 3,
+    "_row": "text23.5"
+  },
+  {
+    "sent_id": "text41.6",
+    "doc_id": "text41",
+    "cue_label": "management",
+    "fold": 5,
+    "_row": "text41.6"
+  },
+  {
+    "sent_id": "text47.3",
+    "doc_id": "text47",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text47.3"
+  },
+  {
+    "sent_id": "text50.3",
+    "doc_id": "text50",
+    "cue_label": "ecological",
+    "fold": 3,
+    "_row": "text50.3"
+  },
+  {
+    "sent_id": "text52.1",
+    "doc_id": "text52",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text52.1"
+  },
+  {
+    "sent_id": "text54.1",
+    "doc_id": "text54",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text54.1"
+  },
+  {
+    "sent_id": "text54.2",
+    "doc_id": "text54",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text54.2"
+  },
+  {
+    "sent_id": "text55.1",
+    "doc_id": "text55",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text55.1"
+  },
+  {
+    "sent_id": "text55.3",
+    "doc_id": "text55",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text55.3"
+  },
+  {
+    "sent_id": "text55.4",
+    "doc_id": "text55",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text55.4"
+  },
+  {
+    "sent_id": "text55.7",
+    "doc_id": "text55",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text55.7"
+  },
+  {
+    "sent_id": "text56.6",
+    "doc_id": "text56",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text56.6"
+  },
+  {
+    "sent_id": "text58.2",
+    "doc_id": "text58",
+    "cue_label": "management",
+    "fold": 3,
+    "_row": "text58.2"
+  },
+  {
+    "sent_id": "text58.4",
+    "doc_id": "text58",
+    "cue_label": "management",
+    "fold": 3,
+    "_row": "text58.4"
+  },
+  {
+    "sent_id": "text58.8",
+    "doc_id": "text58",
+    "cue_label": "management",
+    "fold": 3,
+    "_row": "text58.8"
+  },
+  {
+    "sent_id": "text63.8",
+    "doc_id": "text63",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text63.8"
+  },
+  {
+    "sent_id": "text64.3",
+    "doc_id": "text64",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text64.3"
+  },
+  {
+    "sent_id": "text64.6",
+    "doc_id": "text64",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text64.6"
+  },
+  {
+    "sent_id": "text64.7",
+    "doc_id": "text64",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text64.7"
+  },
+  {
+    "sent_id": "text69.2",
+    "doc_id": "text69",
+    "cue_label": "management",
+    "fold": 5,
+    "_row": "text69.2"
+  },
+  {
+    "sent_id": "text69.3",
+    "doc_id": "text69",
+    "cue_label": "management",
+    "fold": 5,
+    "_row": "text69.3"
+  },
+  {
+    "sent_id": "text72.6",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.6"
+  },
+  {
+    "sent_id": "text72.8",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.8"
+  },
+  {
+    "sent_id": "text72.9",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.9"
+  },
+  {
+    "sent_id": "text72.10",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.10"
+  },
+  {
+    "sent_id": "text72.11",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.11"
+  },
+  {
+    "sent_id": "text72.13",
+    "doc_id": "text72",
+    "cue_label": "management",
+    "fold": 2,
+    "_row": "text72.13"
+  },
+  {
+    "sent_id": "text74.7",
+    "doc_id": "text74",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text74.7"
+  },
+  {
+    "sent_id": "text76.1",
+    "doc_id": "text76",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text76.1"
+  },
+  {
+    "sent_id": "text76.2",
+    "doc_id": "text76",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text76.2"
+  },
+  {
+    "sent_id": "text76.7",
+    "doc_id": "text76",
+    "cue_label": "ecological",
+    "fold": 4,
+    "_row": "text76.7"
+  },
+  {
+    "sent_id": "text77.4",
+    "doc_id": "text77",
+    "cue_label": "management",
+    "fold": 3,
+    "_row": "text77.4"
+  },
+  {
+    "sent_id": "text82.1",
+    "doc_id": "text82",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text82.1"
+  },
+  {
+    "sent_id": "text82.5",
+    "doc_id": "text82",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text82.5"
+  },
+  {
+    "sent_id": "text82.6",
+    "doc_id": "text82",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text82.6"
+  },
+  {
+    "sent_id": "text82.8",
+    "doc_id": "text82",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text82.8"
+  },
+  {
+    "sent_id": "text82.9",
+    "doc_id": "text82",
+    "cue_label": "management",
+    "fold": 4,
+    "_row": "text82.9"
+  },
+  {
+    "sent_id": "text83.1",
+    "doc_id": "text83",
+    "cue_label": "ecological",
+    "fold": 1,
+    "_row": "text83.1"
+  },
+  {
+    "sent_id": "text83.2",
+    "doc_id": "text83",
+    "cue_label": "management",
+    "fold": 1,
+    "_row": "text83.2"
+  },
+  {
+    "sent_id": "text86.1",
+    "doc_id": "text86",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text86.1"
+  },
+  {
+    "sent_id": "text86.2",
+    "doc_id": "text86",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text86.2"
+  },
+  {
+    "sent_id": "text86.5",
+    "doc_id": "text86",
+    "cue_label": "ecological",
+    "fold": 2,
+    "_row": "text86.5"
+  },
+  {
+    "sent_id": "text88.6",
+    "doc_id": "text88",
+    "cue_label": "ecological",
+    "fold": 3,
+    "_row": "text88.6"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "Sentence pairs":13695,
+    "Spearman correlation (TF-IDF vs BERT)":0.36,
+    "p-value":"0.0e+00"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "model": "Baseline (always ecological)",
+    "accuracy": 0.5,
+    "f1_ecological": 0.6667,
+    "f1_management": 0,
+    "macro_f1": 0.3333
+  },
+  {
+    "model": "L2, cues removed (main)",
+    "features": 180,
+    "nonzero": 180,
+    "accuracy": 0.7714,
+    "f1_ecological": 0.7778,
+    "f1_management": 0.7647,
+    "macro_f1": 0.7712
+  },
+  {
+    "model": "L1, cues removed",
+    "features": 180,
+    "nonzero": 31,
+    "accuracy": 0.5857,
+    "f1_ecological": 0.5397,
+    "f1_management": 0.6234,
+    "macro_f1": 0.5815
+  },
+  {
+    "model": "L2, cues kept (leakage check)",
+    "features": 201,
+    "nonzero": 201,
+    "accuracy": 0.7857,
+    "f1_ecological": 0.8052,
+    "f1_management": 0.7619,
+    "macro_f1": 0.7835
+  }
+]

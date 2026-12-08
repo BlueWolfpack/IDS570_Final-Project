@@ -1,0 +1,9 @@
+spacy>=3.7,<3.9
+pandas
+transformers
+torch
+scikit-learn      # k-means, PCA
+umap-learn        # optional: UMAP plot
+matplotlib
+sentence-transformers
+tabulate

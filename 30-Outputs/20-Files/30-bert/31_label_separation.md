@@ -1,0 +1,4 @@
+| Method   |   Within ecological |   Within management |   Ecological vs management |   Separation (within - between) |   Separation in SDs |   Mean of all pairs |
+|:---------|--------------------:|--------------------:|---------------------------:|--------------------------------:|--------------------:|--------------------:|
+| TF-IDF   |               0.063 |               0.07  |                      0.049 |                           0.017 |                0.36 |               0.056 |
+| BERT     |               0.47  |               0.456 |                      0.408 |                           0.055 |                0.47 |               0.443 |

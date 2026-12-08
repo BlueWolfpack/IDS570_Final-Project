@@ -7,8 +7,37 @@ library(quanteda.textstats)
 library(jsonlite)
 library(patchwork)
 library(stringr)
+library(knitr)
 
-abstracts <- fromJSON("C:/Users/laura/Documents/IDS 570/IDS570_Final-Project/n_labeled_abstracts.json")[-1,] # drop the notes obj in row 1
+# Project folder = one level above this script (works on any computer).
+# Rscript: found from the script's own path. RStudio "Source": uses the working
+# directory, so set it to the project folder first (Session > Set Working Directory).
+script_arg   <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
+PROJECT_ROOT <- if (length(script_arg)) normalizePath(file.path(dirname(script_arg), ".."), winslash = "/") else getwd()
+if (!dir.exists(file.path(PROJECT_ROOT, "00-Data"))) {
+  stop("Can't find 00-Data in ", PROJECT_ROOT, ". Run from the project folder.")
+}
+CUE_PATH  <- file.path(PROJECT_ROOT, "00-Data/cue_lists.json")
+FIG_DIR   <- file.path(PROJECT_ROOT, "30-Outputs/10-Figures/10-TF-IDF")
+OUT_DIR   <- file.path(PROJECT_ROOT, "30-Outputs/20-Files/10-TF-IDF")      # tables for RESULTS.md
+SENT_PATH <- file.path(OUT_DIR, "nitrogen_sentences.json")                 # read by 20-spaCy.py
+dir.create(FIG_DIR, recursive = TRUE, showWarnings = FALSE)
+dir.create(OUT_DIR, recursive = TRUE, showWarnings = FALSE)
+
+# stop early with a clear message if an input is missing
+for (p in c(CUE_PATH, file.path(PROJECT_ROOT, "00-Data/n_labeled_abstracts.json"))) {
+  if (!file.exists(p)) stop("Missing input: ", p)
+}
+
+source(file.path(PROJECT_ROOT, "10-Code/05-text_cleaning.R"))   # STOPWORDS, clean_tokens()
+
+abstracts <- fromJSON(file.path(PROJECT_ROOT, "00-Data/n_labeled_abstracts.json"))[-1,] # drop the notes obj in row 1
+cues <- fromJSON(CUE_PATH)   # same cue lists the BERT and logistic steps use
+
+save_md <- function(df, name) {
+  writeLines(kable(df, format = "pipe", row.names = FALSE), file.path(OUT_DIR, name))
+}
+
 
 # for obtaining the number of occurrences per abstract, total occurrences, and distribution of the work "nitrogen"
 pattern <- regex("\\bnitrogen(?!ase)", ignore_case = TRUE)
@@ -37,10 +66,7 @@ p_dist <- ggplot(abstracts, aes(x = n_nitrogen)) +
 
 p_dist
 
-fig_dir <- "C:/Users/laura/Documents/IDS 570/IDS570_Final-Project/30-Figures"
-dir.create(fig_dir, showWarnings = FALSE)   # creates it only if it doesn't exist
-
-ggsave(file.path(fig_dir, "nitrogen_distribution.png"), p_dist,
+ggsave(file.path(FIG_DIR, "nitrogen_distribution.png"), p_dist,
        width = 8, height = 5, dpi = 300)
 
 corp <- corpus(abstracts, text_field = "abstract")
@@ -59,44 +85,22 @@ sent_df <- data.frame(sent_id  = docnames(sents),
                       title    = docvars(sents, "title"),
                       sentence = as.character(sents))
 
-write_json(sent_df, "nitrogen_sentences.json",
+write_json(sent_df, SENT_PATH,
            pretty = TRUE,        # indented, readable on GitHub
            auto_unbox = TRUE)    # "sentence": "..." instead of "sentence": ["..."]
 
 # Check that it reads back the same
-check <- fromJSON("nitrogen_sentences.json")
+check <- fromJSON(SENT_PATH)
 nrow(check) == nrow(sent_df)
 
-# tokenized/cleaned (for TF-IDF only)
-toks <- tokens(sents,
-               remove_punct = TRUE,   
-               remove_numbers = TRUE, # drops "4.73"; keeps "n2o", "no3"
-               remove_symbols = TRUE, # drops ±, °, μ
-               remove_url = TRUE,
-               split_hyphens = FALSE) # This allows us to keep nitrogen-cycling
-toks <- tokens_tolower(toks)
-
-# keep hairy vetch (its a plant) as a token phrase
-toks <- tokens_compound(toks, phrase("hairy vetch"))
-
-# custom stopword list 
-# there are no instances of "may" appearing as the month
-stops <- c(setdiff(stopwords("en"), c("not", "no", "nor")), "however", "may")
-toks  <- tokens_remove(toks, stops)
+# tokenized/cleaned (settings in 05-text_cleaning.r)
+toks <- clean_tokens(sents)
 
 # Drop concept word and weak-label cue words (avoids leakage)
-cues_ecological <- c("availab*", "uptake", "acqui*", "nutrient*", "limit*",
-                     "supply", "supplie*", "demand", "recover*", "immobili*",
-                     "mineraliz*", "nitrification", "denitrif*", 
-                     "nitrogen-cycling", "cycling", "cycle", "transformation*", 
-                     "fixation", "fixing", "ammonia-oxidi*")
-
-cues_management <- c("loss*", "lost", "leach*", "emission*", "emitted", 
-                     "surplus*", "pollut*", "fertili*", "application*", 
-                     "applied", "manure*", "residue*", "legume*", "input", 
-                     "inputs", "amendment*")
-cues_management_phrases <- c("nitrous oxide", "environmental risk*",
-                             "cover crop*", "use efficiency")
+# cue lists come from 00-Data/cue_lists.json (edit them there)
+cues_ecological         <- cues$ecological
+cues_management         <- cues$management
+cues_management_phrases <- cues$management_phrases
 
 toks_cmp <- tokens_compound(toks, phrase(cues_management_phrases))  # "nitrous oxide" -> "nitrous_oxide"
 mgmt_all <- c(cues_management, gsub(" ", "_", cues_management_phrases))
@@ -143,10 +147,38 @@ p2 <- plot_top(stem_top_feats, "Top 25 features (stemmed)")
 
 p1 + p2   # side by side
 
-ggsave(file.path(fig_dir, "top_features_unstemmed.png"), p1, width = 7, height = 6, dpi = 300)
-ggsave(file.path(fig_dir, "top_features_stemmed.png"),   p2, width = 7, height = 6, dpi = 300)
-ggsave(file.path(fig_dir, "top_features.png"), p1 + p2, width = 11, height = 6, dpi = 300)
+ggsave(file.path(FIG_DIR, "top_features_unstemmed.png"), p1, width = 7, height = 6, dpi = 300)
+ggsave(file.path(FIG_DIR, "top_features_stemmed.png"),   p2, width = 7, height = 6, dpi = 300)
+ggsave(file.path(FIG_DIR, "top_features.png"), p1 + p2, width = 11, height = 6, dpi = 300)
 
 # save Both side by side in one image
 combined <- patchwork::wrap_plots(p1, p2)
-ggsave(file.path(fig_dir, "10-top_features_both.png"), combined, width = 12, height = 6, dpi = 300)
+ggsave(file.path(FIG_DIR, "10-top_features_both.png"), combined, width = 12, height = 6, dpi = 300)
+
+
+# ---- Tables for RESULTS.md ----------------------------------------------
+counts <- data.frame(
+  measure = c("Abstracts in corpus", "Abstracts mentioning nitrogen",
+              "Mentions of nitrogen", "Sentences containing nitrogen"),
+  value   = c(nrow(abstracts), sum(abstracts$n_nitrogen > 0, na.rm = TRUE),
+              sum(abstracts$n_nitrogen, na.rm = TRUE), ndoc(sents))
+)
+save_md(counts, "10_nitrogen_counts.md")
+
+labs_tab <- table(docvars(sents, "label"), useNA = "ifany")
+label_counts <- data.frame(
+  label     = ifelse(is.na(names(labs_tab)), "mixed or none", names(labs_tab)),
+  sentences = as.integer(labs_tab)
+)
+save_md(label_counts, "11_cue_label_counts.md")
+
+top_table <- data.frame(
+  rank      = seq_along(top_feats),
+  unstemmed = names(top_feats),
+  n         = as.integer(top_feats),
+  stemmed   = names(stem_top_feats)[seq_along(top_feats)],
+  n_stemmed = as.integer(stem_top_feats)[seq_along(top_feats)]
+)
+save_md(top_table, "12_top_features.md")
+
+cat("Saved figures to", FIG_DIR, "\nSaved tables to", OUT_DIR, "\n")

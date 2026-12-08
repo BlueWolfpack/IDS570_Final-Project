@@ -1,0 +1,7 @@
+| Query               | Expected label   | Hits with expected label (of 10)   |   ecological |   management |   mixed |   none (no cue words) |   Top score |   Score at rank 10 |
+|:--------------------|:-----------------|:-----------------------------------|-------------:|-------------:|--------:|----------------------:|------------:|-------------------:|
+| Plant nutrient      | ecological       | 4                                  |            4 |            3 |       3 |                     0 |       0.733 |              0.608 |
+| Microbial cycling   | ecological       | 5                                  |            5 |            0 |       4 |                     1 |       0.823 |              0.712 |
+| Loss to environment | management       | 1                                  |            4 |            1 |       3 |                     2 |       0.671 |              0.591 |
+| Fertilizer input    | management       | 6                                  |            1 |            6 |       3 |                     0 |       0.732 |              0.603 |
+| Measured property   | n/a              | n/a                                |            3 |            2 |       0 |                     5 |       0.753 |              0.621 |

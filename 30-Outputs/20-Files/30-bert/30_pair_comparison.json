@@ -1,0 +1,56 @@
+[
+  {
+    "Comparison":"Notation A: \"N\" vs \"nitrogen\"",
+    "TF-IDF":1.0,
+    "BERT":0.95,
+    "BERT - TF-IDF":-0.05
+  },
+  {
+    "Comparison":"Notation B: N, ECM, SOM",
+    "TF-IDF":0.88,
+    "BERT":0.88,
+    "BERT - TF-IDF":0.0
+  },
+  {
+    "Comparison":"Paraphrase pair",
+    "TF-IDF":0.27,
+    "BERT":0.62,
+    "BERT - TF-IDF":0.35
+  },
+  {
+    "Comparison":"Ecological vs ecological",
+    "TF-IDF":0.09,
+    "BERT":0.66,
+    "BERT - TF-IDF":0.57
+  },
+  {
+    "Comparison":"Management vs management",
+    "TF-IDF":0.09,
+    "BERT":0.4,
+    "BERT - TF-IDF":0.31
+  },
+  {
+    "Comparison":"Ecological vs management (avg of 4)",
+    "TF-IDF":0.11,
+    "BERT":0.48,
+    "BERT - TF-IDF":0.37
+  },
+  {
+    "Comparison":"Both uses vs ecological (avg of 2)",
+    "TF-IDF":0.1,
+    "BERT":0.63,
+    "BERT - TF-IDF":0.53
+  },
+  {
+    "Comparison":"Both uses vs management (avg of 2)",
+    "TF-IDF":0.08,
+    "BERT":0.52,
+    "BERT - TF-IDF":0.45
+  },
+  {
+    "Comparison":"Control vs all others (avg of 11)",
+    "TF-IDF":0.11,
+    "BERT":0.45,
+    "BERT - TF-IDF":0.34
+  }
+]

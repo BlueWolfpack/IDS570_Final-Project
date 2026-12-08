@@ -1,0 +1,57 @@
+[
+  {
+    "Query":"Plant nutrient",
+    "Expected label":"ecological",
+    "Hits with expected label (of 10)":4,
+    "ecological":4,
+    "management":3,
+    "mixed":3,
+    "none (no cue words)":0,
+    "Top score":0.733,
+    "Score at rank 10":0.608
+  },
+  {
+    "Query":"Microbial cycling",
+    "Expected label":"ecological",
+    "Hits with expected label (of 10)":5,
+    "ecological":5,
+    "management":0,
+    "mixed":4,
+    "none (no cue words)":1,
+    "Top score":0.823,
+    "Score at rank 10":0.712
+  },
+  {
+    "Query":"Loss to environment",
+    "Expected label":"management",
+    "Hits with expected label (of 10)":1,
+    "ecological":4,
+    "management":1,
+    "mixed":3,
+    "none (no cue words)":2,
+    "Top score":0.671,
+    "Score at rank 10":0.591
+  },
+  {
+    "Query":"Fertilizer input",
+    "Expected label":"management",
+    "Hits with expected label (of 10)":6,
+    "ecological":1,
+    "management":6,
+    "mixed":3,
+    "none (no cue words)":0,
+    "Top score":0.732,
+    "Score at rank 10":0.603
+  },
+  {
+    "Query":"Measured property",
+    "Expected label":"n\/a",
+    "Hits with expected label (of 10)":"n\/a",
+    "ecological":3,
+    "management":2,
+    "mixed":0,
+    "none (no cue words)":5,
+    "Top score":0.753,
+    "Score at rank 10":0.621
+  }
+]

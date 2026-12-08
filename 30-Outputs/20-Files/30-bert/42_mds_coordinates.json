@@ -1,0 +1,1164 @@
+[
+  {
+    "sent_id":"text1.1",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":0.1059,
+    "mds_y":-0.0318
+  },
+  {
+    "sent_id":"text1.2",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.0618,
+    "mds_y":-0.0039
+  },
+  {
+    "sent_id":"text1.4",
+    "cue_label":"management",
+    "country_group":"China",
+    "mds_x":-0.0214,
+    "mds_y":0.5086
+  },
+  {
+    "sent_id":"text1.5",
+    "cue_label":"none",
+    "country_group":"China",
+    "mds_x":-0.2063,
+    "mds_y":-0.0678
+  },
+  {
+    "sent_id":"text1.6",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.0001,
+    "mds_y":0.2348
+  },
+  {
+    "sent_id":"text1.8",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":0.3075,
+    "mds_y":0.4841
+  },
+  {
+    "sent_id":"text2.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.3781,
+    "mds_y":0.1491
+  },
+  {
+    "sent_id":"text2.2",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.3445,
+    "mds_y":0.1088
+  },
+  {
+    "sent_id":"text2.3",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.3715,
+    "mds_y":0.0922
+  },
+  {
+    "sent_id":"text2.4",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.4369,
+    "mds_y":0.0626
+  },
+  {
+    "sent_id":"text2.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.0805,
+    "mds_y":-0.3944
+  },
+  {
+    "sent_id":"text2.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.283,
+    "mds_y":0.2752
+  },
+  {
+    "sent_id":"text2.7",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1015,
+    "mds_y":0.1951
+  },
+  {
+    "sent_id":"text2.9",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.2459,
+    "mds_y":-0.0878
+  },
+  {
+    "sent_id":"text2.10",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2132,
+    "mds_y":0.1224
+  },
+  {
+    "sent_id":"text2.12",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1636,
+    "mds_y":0.1852
+  },
+  {
+    "sent_id":"text3.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.429,
+    "mds_y":0.1585
+  },
+  {
+    "sent_id":"text4.2",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.2779,
+    "mds_y":0.3999
+  },
+  {
+    "sent_id":"text4.3",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":0.1557,
+    "mds_y":0.3818
+  },
+  {
+    "sent_id":"text4.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.0653,
+    "mds_y":-0.1026
+  },
+  {
+    "sent_id":"text4.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.0744,
+    "mds_y":-0.3598
+  },
+  {
+    "sent_id":"text4.12",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.1801,
+    "mds_y":-0.057
+  },
+  {
+    "sent_id":"text4.13",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.0863,
+    "mds_y":-0.5622
+  },
+  {
+    "sent_id":"text5.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.3174,
+    "mds_y":-0.3729
+  },
+  {
+    "sent_id":"text5.2",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.2046,
+    "mds_y":-0.0161
+  },
+  {
+    "sent_id":"text5.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1163,
+    "mds_y":-0.3278
+  },
+  {
+    "sent_id":"text5.9",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.195,
+    "mds_y":-0.2029
+  },
+  {
+    "sent_id":"text7.1",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.0811,
+    "mds_y":0.128
+  },
+  {
+    "sent_id":"text7.2",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.2227,
+    "mds_y":0.3558
+  },
+  {
+    "sent_id":"text7.4",
+    "cue_label":"none",
+    "country_group":"China",
+    "mds_x":-0.3151,
+    "mds_y":0.2271
+  },
+  {
+    "sent_id":"text7.6",
+    "cue_label":"none",
+    "country_group":"China",
+    "mds_x":-0.1908,
+    "mds_y":0.3291
+  },
+  {
+    "sent_id":"text7.7",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.3232,
+    "mds_y":0.3812
+  },
+  {
+    "sent_id":"text7.8",
+    "cue_label":"none",
+    "country_group":"China",
+    "mds_x":-0.3023,
+    "mds_y":0.3904
+  },
+  {
+    "sent_id":"text7.9",
+    "cue_label":"ecological",
+    "country_group":"China",
+    "mds_x":-0.2902,
+    "mds_y":0.362
+  },
+  {
+    "sent_id":"text9.9",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.0604,
+    "mds_y":0.3091
+  },
+  {
+    "sent_id":"text10.2",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.1964,
+    "mds_y":0.0308
+  },
+  {
+    "sent_id":"text10.3",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.3636,
+    "mds_y":0.0424
+  },
+  {
+    "sent_id":"text10.4",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.1485,
+    "mds_y":0.0813
+  },
+  {
+    "sent_id":"text10.5",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.1533,
+    "mds_y":0.0269
+  },
+  {
+    "sent_id":"text10.6",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.1594,
+    "mds_y":-0.0565
+  },
+  {
+    "sent_id":"text10.7",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.0622,
+    "mds_y":0.0361
+  },
+  {
+    "sent_id":"text10.9",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":-0.1128,
+    "mds_y":-0.0445
+  },
+  {
+    "sent_id":"text13.8",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":0.042,
+    "mds_y":0.448
+  },
+  {
+    "sent_id":"text14.3",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.2569,
+    "mds_y":-0.2511
+  },
+  {
+    "sent_id":"text14.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1938,
+    "mds_y":-0.3582
+  },
+  {
+    "sent_id":"text14.5",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.1641,
+    "mds_y":-0.2805
+  },
+  {
+    "sent_id":"text14.7",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.1461,
+    "mds_y":-0.212
+  },
+  {
+    "sent_id":"text18.4",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.3654,
+    "mds_y":-0.2377
+  },
+  {
+    "sent_id":"text20.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1905,
+    "mds_y":0.1987
+  },
+  {
+    "sent_id":"text20.2",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2504,
+    "mds_y":0.2802
+  },
+  {
+    "sent_id":"text20.3",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":-0.1923,
+    "mds_y":0.2611
+  },
+  {
+    "sent_id":"text20.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2961,
+    "mds_y":0.094
+  },
+  {
+    "sent_id":"text20.5",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.3961,
+    "mds_y":0.3808
+  },
+  {
+    "sent_id":"text20.8",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2679,
+    "mds_y":0.0119
+  },
+  {
+    "sent_id":"text21.3",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1889,
+    "mds_y":-0.1281
+  },
+  {
+    "sent_id":"text21.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.2777,
+    "mds_y":-0.3595
+  },
+  {
+    "sent_id":"text21.7",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2735,
+    "mds_y":-0.3612
+  },
+  {
+    "sent_id":"text23.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2933,
+    "mds_y":0.2218
+  },
+  {
+    "sent_id":"text23.2",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.3395,
+    "mds_y":0.2541
+  },
+  {
+    "sent_id":"text23.3",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.3049,
+    "mds_y":0.1596
+  },
+  {
+    "sent_id":"text23.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.281,
+    "mds_y":0.2536
+  },
+  {
+    "sent_id":"text23.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.0985,
+    "mds_y":0.2858
+  },
+  {
+    "sent_id":"text25.5",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":0.1009,
+    "mds_y":0.3986
+  },
+  {
+    "sent_id":"text28.6",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.4956,
+    "mds_y":0.0647
+  },
+  {
+    "sent_id":"text33.5",
+    "cue_label":"none",
+    "country_group":"Other (Arctic, USA)",
+    "mds_x":-0.0215,
+    "mds_y":0.4608
+  },
+  {
+    "sent_id":"text33.8",
+    "cue_label":"none",
+    "country_group":"Other (Arctic, USA)",
+    "mds_x":-0.4987,
+    "mds_y":-0.1038
+  },
+  {
+    "sent_id":"text34.6",
+    "cue_label":"ecological",
+    "country_group":"Other (Arctic, USA)",
+    "mds_x":-0.0862,
+    "mds_y":-0.5295
+  },
+  {
+    "sent_id":"text41.4",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.0012,
+    "mds_y":-0.4402
+  },
+  {
+    "sent_id":"text41.6",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.2028,
+    "mds_y":-0.2526
+  },
+  {
+    "sent_id":"text41.8",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.0902,
+    "mds_y":-0.4398
+  },
+  {
+    "sent_id":"text45.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2784,
+    "mds_y":-0.1809
+  },
+  {
+    "sent_id":"text47.3",
+    "cue_label":"management",
+    "country_group":"Africa (Zambia, Kenya)",
+    "mds_x":0.4542,
+    "mds_y":0.3862
+  },
+  {
+    "sent_id":"text50.2",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.1964,
+    "mds_y":0.5172
+  },
+  {
+    "sent_id":"text50.3",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.1339,
+    "mds_y":-0.3738
+  },
+  {
+    "sent_id":"text50.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.077,
+    "mds_y":-0.1344
+  },
+  {
+    "sent_id":"text50.10",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.1959,
+    "mds_y":-0.4877
+  },
+  {
+    "sent_id":"text50.11",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.2194,
+    "mds_y":-0.2748
+  },
+  {
+    "sent_id":"text50.12",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.0839,
+    "mds_y":-0.2758
+  },
+  {
+    "sent_id":"text52.1",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":-0.0333,
+    "mds_y":0.0333
+  },
+  {
+    "sent_id":"text52.2",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.0928,
+    "mds_y":-0.0492
+  },
+  {
+    "sent_id":"text52.8",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.0358,
+    "mds_y":-0.0819
+  },
+  {
+    "sent_id":"text54.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.1473,
+    "mds_y":-0.163
+  },
+  {
+    "sent_id":"text54.2",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.0302,
+    "mds_y":-0.1625
+  },
+  {
+    "sent_id":"text54.6",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.094,
+    "mds_y":0.3843
+  },
+  {
+    "sent_id":"text54.7",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.3917,
+    "mds_y":-0.3183
+  },
+  {
+    "sent_id":"text54.9",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.0579,
+    "mds_y":0.0884
+  },
+  {
+    "sent_id":"text54.10",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.1687,
+    "mds_y":0.0906
+  },
+  {
+    "sent_id":"text55.1",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.2427,
+    "mds_y":-0.0198
+  },
+  {
+    "sent_id":"text55.3",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.3769,
+    "mds_y":0.1
+  },
+  {
+    "sent_id":"text55.4",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.3518,
+    "mds_y":-0.1029
+  },
+  {
+    "sent_id":"text55.6",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.3501,
+    "mds_y":0.0323
+  },
+  {
+    "sent_id":"text55.7",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.2902,
+    "mds_y":0.0246
+  },
+  {
+    "sent_id":"text55.8",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.217,
+    "mds_y":0.0666
+  },
+  {
+    "sent_id":"text56.6",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4228,
+    "mds_y":0.156
+  },
+  {
+    "sent_id":"text58.2",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.3627,
+    "mds_y":0.1688
+  },
+  {
+    "sent_id":"text58.4",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.3133,
+    "mds_y":0.0939
+  },
+  {
+    "sent_id":"text58.6",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":0.4487,
+    "mds_y":-0.0579
+  },
+  {
+    "sent_id":"text58.8",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.409,
+    "mds_y":0.004
+  },
+  {
+    "sent_id":"text58.9",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":0.5138,
+    "mds_y":0.1814
+  },
+  {
+    "sent_id":"text61.2",
+    "cue_label":"ecological",
+    "country_group":"Netherlands",
+    "mds_x":-0.3242,
+    "mds_y":-0.2074
+  },
+  {
+    "sent_id":"text61.3",
+    "cue_label":"ecological",
+    "country_group":"Netherlands",
+    "mds_x":0.3313,
+    "mds_y":0.3318
+  },
+  {
+    "sent_id":"text61.5",
+    "cue_label":"mixed",
+    "country_group":"Netherlands",
+    "mds_x":0.0717,
+    "mds_y":-0.221
+  },
+  {
+    "sent_id":"text61.8",
+    "cue_label":"ecological",
+    "country_group":"Netherlands",
+    "mds_x":-0.1431,
+    "mds_y":-0.4189
+  },
+  {
+    "sent_id":"text61.9",
+    "cue_label":"mixed",
+    "country_group":"Netherlands",
+    "mds_x":-0.0895,
+    "mds_y":-0.1668
+  },
+  {
+    "sent_id":"text63.8",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.1614,
+    "mds_y":0.2906
+  },
+  {
+    "sent_id":"text64.3",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":-0.4119,
+    "mds_y":-0.111
+  },
+  {
+    "sent_id":"text64.6",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":-0.227,
+    "mds_y":-0.1079
+  },
+  {
+    "sent_id":"text64.7",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.1989,
+    "mds_y":0.3495
+  },
+  {
+    "sent_id":"text64.11",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.3879,
+    "mds_y":-0.0863
+  },
+  {
+    "sent_id":"text68.7",
+    "cue_label":"none",
+    "country_group":"Africa (Zambia, Kenya)",
+    "mds_x":0.1169,
+    "mds_y":0.4414
+  },
+  {
+    "sent_id":"text69.2",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.2285,
+    "mds_y":-0.1519
+  },
+  {
+    "sent_id":"text69.3",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.3185,
+    "mds_y":0.1632
+  },
+  {
+    "sent_id":"text69.10",
+    "cue_label":"none",
+    "country_group":"Japan",
+    "mds_x":0.2078,
+    "mds_y":0.1665
+  },
+  {
+    "sent_id":"text71.10",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.0507,
+    "mds_y":-0.0671
+  },
+  {
+    "sent_id":"text72.2",
+    "cue_label":"mixed",
+    "country_group":"Japan",
+    "mds_x":0.2986,
+    "mds_y":-0.2634
+  },
+  {
+    "sent_id":"text72.5",
+    "cue_label":"none",
+    "country_group":"Japan",
+    "mds_x":0.3411,
+    "mds_y":-0.4965
+  },
+  {
+    "sent_id":"text72.6",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4292,
+    "mds_y":-0.2553
+  },
+  {
+    "sent_id":"text72.8",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4883,
+    "mds_y":-0.267
+  },
+  {
+    "sent_id":"text72.9",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4369,
+    "mds_y":-0.1487
+  },
+  {
+    "sent_id":"text72.10",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.5882,
+    "mds_y":-0.1842
+  },
+  {
+    "sent_id":"text72.11",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4021,
+    "mds_y":-0.2911
+  },
+  {
+    "sent_id":"text72.13",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4001,
+    "mds_y":-0.2212
+  },
+  {
+    "sent_id":"text74.1",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.3521,
+    "mds_y":-0.1431
+  },
+  {
+    "sent_id":"text74.2",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.353,
+    "mds_y":-0.1247
+  },
+  {
+    "sent_id":"text74.7",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.3162,
+    "mds_y":-0.2012
+  },
+  {
+    "sent_id":"text74.9",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.0915,
+    "mds_y":-0.2692
+  },
+  {
+    "sent_id":"text76.1",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.0263,
+    "mds_y":-0.3399
+  },
+  {
+    "sent_id":"text76.2",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":-0.0091,
+    "mds_y":-0.3153
+  },
+  {
+    "sent_id":"text76.7",
+    "cue_label":"ecological",
+    "country_group":"Japan",
+    "mds_x":0.0732,
+    "mds_y":0.1454
+  },
+  {
+    "sent_id":"text76.8",
+    "cue_label":"none",
+    "country_group":"Japan",
+    "mds_x":-0.4366,
+    "mds_y":-0.4027
+  },
+  {
+    "sent_id":"text77.1",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.0378,
+    "mds_y":-0.2329
+  },
+  {
+    "sent_id":"text77.3",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.1236,
+    "mds_y":-0.0676
+  },
+  {
+    "sent_id":"text77.4",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":0.2322,
+    "mds_y":0.313
+  },
+  {
+    "sent_id":"text77.5",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.1851,
+    "mds_y":-0.2691
+  },
+  {
+    "sent_id":"text77.6",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.0719,
+    "mds_y":0.07
+  },
+  {
+    "sent_id":"text77.9",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":-0.1211,
+    "mds_y":-0.1698
+  },
+  {
+    "sent_id":"text78.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.2565,
+    "mds_y":-0.4638
+  },
+  {
+    "sent_id":"text79.11",
+    "cue_label":"ecological",
+    "country_group":"Africa (Zambia, Kenya)",
+    "mds_x":-0.0743,
+    "mds_y":-0.2079
+  },
+  {
+    "sent_id":"text82.1",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4675,
+    "mds_y":0.1498
+  },
+  {
+    "sent_id":"text82.2",
+    "cue_label":"mixed",
+    "country_group":"Japan",
+    "mds_x":0.437,
+    "mds_y":0.1019
+  },
+  {
+    "sent_id":"text82.3",
+    "cue_label":"mixed",
+    "country_group":"Japan",
+    "mds_x":0.563,
+    "mds_y":0.0106
+  },
+  {
+    "sent_id":"text82.4",
+    "cue_label":"mixed",
+    "country_group":"Japan",
+    "mds_x":0.5181,
+    "mds_y":0.062
+  },
+  {
+    "sent_id":"text82.5",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4081,
+    "mds_y":0.047
+  },
+  {
+    "sent_id":"text82.6",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.4907,
+    "mds_y":0.0261
+  },
+  {
+    "sent_id":"text82.7",
+    "cue_label":"none",
+    "country_group":"Japan",
+    "mds_x":0.5851,
+    "mds_y":0.0931
+  },
+  {
+    "sent_id":"text82.8",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.48,
+    "mds_y":-0.0168
+  },
+  {
+    "sent_id":"text82.9",
+    "cue_label":"management",
+    "country_group":"Japan",
+    "mds_x":0.338,
+    "mds_y":-0.1372
+  },
+  {
+    "sent_id":"text83.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.4056,
+    "mds_y":-0.0269
+  },
+  {
+    "sent_id":"text83.2",
+    "cue_label":"management",
+    "country_group":"No place named",
+    "mds_x":-0.0042,
+    "mds_y":0.4254
+  },
+  {
+    "sent_id":"text83.4",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.4209,
+    "mds_y":0.2152
+  },
+  {
+    "sent_id":"text83.7",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.3003,
+    "mds_y":-0.0233
+  },
+  {
+    "sent_id":"text83.8",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.397,
+    "mds_y":-0.016
+  },
+  {
+    "sent_id":"text85.2",
+    "cue_label":"mixed",
+    "country_group":"Africa (Zambia, Kenya)",
+    "mds_x":0.0087,
+    "mds_y":-0.2045
+  },
+  {
+    "sent_id":"text85.12",
+    "cue_label":"none",
+    "country_group":"Africa (Zambia, Kenya)",
+    "mds_x":0.0003,
+    "mds_y":-0.1326
+  },
+  {
+    "sent_id":"text86.1",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.0376,
+    "mds_y":0.215
+  },
+  {
+    "sent_id":"text86.2",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1248,
+    "mds_y":0.428
+  },
+  {
+    "sent_id":"text86.3",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":-0.1547,
+    "mds_y":0.5104
+  },
+  {
+    "sent_id":"text86.5",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.212,
+    "mds_y":-0.3799
+  },
+  {
+    "sent_id":"text86.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.2066,
+    "mds_y":0.2565
+  },
+  {
+    "sent_id":"text86.7",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.2178,
+    "mds_y":-0.4866
+  },
+  {
+    "sent_id":"text86.8",
+    "cue_label":"none",
+    "country_group":"No place named",
+    "mds_x":-0.0666,
+    "mds_y":0.2369
+  },
+  {
+    "sent_id":"text87.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.0906,
+    "mds_y":0.5909
+  },
+  {
+    "sent_id":"text88.1",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.126,
+    "mds_y":-0.119
+  },
+  {
+    "sent_id":"text88.4",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.2752,
+    "mds_y":0.303
+  },
+  {
+    "sent_id":"text88.6",
+    "cue_label":"ecological",
+    "country_group":"No place named",
+    "mds_x":0.0655,
+    "mds_y":0.0233
+  },
+  {
+    "sent_id":"text88.8",
+    "cue_label":"mixed",
+    "country_group":"No place named",
+    "mds_x":0.3381,
+    "mds_y":-0.3862
+  }
+]

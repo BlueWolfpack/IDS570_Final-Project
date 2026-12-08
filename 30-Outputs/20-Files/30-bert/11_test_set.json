@@ -1,0 +1,74 @@
+[
+  {
+    "source":"abbreviated",
+    "sent_id":"text7.9",
+    "label":"Notation A (abbreviated)",
+    "sentence":"Our results show that, without large differences in root mycorrhizal community, the N uptake patterns of understory trees vary between beneath different overstory trees."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text7.9",
+    "label":"Notation A (expanded)",
+    "sentence":"Our results show that, without large differences in root mycorrhizal community, the nitrogen uptake patterns of understory trees vary between beneath different overstory trees."
+  },
+  {
+    "source":"abbreviated",
+    "sent_id":"text2.2",
+    "label":"Notation B (abbreviated)",
+    "sentence":"Through their access to organic N, ectomycorrhizal (ECM) fungi compete with free-living soil microbes; this competition is thought to slow down SOM decomposition."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text2.2",
+    "label":"Notation B (expanded)",
+    "sentence":"Through their access to organic nitrogen, ectomycorrhizal fungi compete with free-living soil microbes; this competition is thought to slow down soil organic matter decomposition."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text1.1",
+    "label":"Paraphrase (text1.1)",
+    "sentence":"Nitrogen is one of the most common limiting nutrients for primary production in terrestrial ecosystems."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text4.2",
+    "label":"Paraphrase (text4.2)",
+    "sentence":"The most limiting resources for plant growth in arid regions is nitrogen as well as water."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text1.2",
+    "label":"Ecological (text1.2)",
+    "sentence":"Soil microbes transform organic nitrogen into inorganic nitrogen, which is available to plants, but soil microbe activity in drylands is sometimes critically suppressed by environmental factors, such as low soil substrate availability or high salinity."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text7.1",
+    "label":"Ecological (text7.1)",
+    "sentence":"Nitrogen is an essential plant nutrient, and plants can take up nitrogen from several sources, including via mycorrhizal fungal associations."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text41.6",
+    "label":"Management (text41.6)",
+    "sentence":"In agricultural soil, nitrous oxide is emitted from fertilizer and soil nitrogen."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text72.8",
+    "label":"Management (text72.8)",
+    "sentence":"The Hokkaido dairy farms had a smaller nitrogen surplus and higher nitrogen use efficiency than farms in other countries."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text85.2",
+    "label":"Both uses (text85.2)",
+    "sentence":"While soil microbial nitrification supplies available nitrogen, excessive nitrification leads to nitrogen loss."
+  },
+  {
+    "source":"corpus",
+    "sent_id":"text83.8",
+    "label":"Control: earthworms (text83.8)",
+    "sentence":"In conclusion, the interaction between soil microbes and earthworm is influenced by earthworm species, consequently influencing the soil carbon and nitrogen dynamics."
+  }
+]

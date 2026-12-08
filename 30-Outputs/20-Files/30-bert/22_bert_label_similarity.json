@@ -1,0 +1,26 @@
+{
+  "ecological":{
+    "ecological":0.47,
+    "management":0.408,
+    "mixed":0.456,
+    "none":0.448
+  },
+  "management":{
+    "ecological":0.408,
+    "management":0.456,
+    "mixed":0.449,
+    "none":0.399
+  },
+  "mixed":{
+    "ecological":0.456,
+    "management":0.449,
+    "mixed":0.49,
+    "none":0.44
+  },
+  "none":{
+    "ecological":0.448,
+    "management":0.399,
+    "mixed":0.44,
+    "none":0.44
+  }
+}

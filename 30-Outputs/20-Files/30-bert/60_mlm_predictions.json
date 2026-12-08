@@ -1,0 +1,162 @@
+[
+  {
+    "Probe":"Organic to ? nitrogen",
+    "Type":"domain term",
+    "Model":"BERT",
+    "Guess 1":"inorganic (0.51)",
+    "Guess 2":"organic (0.11)",
+    "Guess 3":"synthetic (0.08)",
+    "Guess 4":"plant (0.03)",
+    "Guess 5":"mineral (0.03)"
+  },
+  {
+    "Probe":"? nutrients",
+    "Type":"domain term",
+    "Model":"BERT",
+    "Guess 1":"essential (0.20)",
+    "Guess 2":"primary (0.10)",
+    "Guess 3":"organic (0.07)",
+    "Guess 4":"soil (0.05)",
+    "Guess 5":"available (0.05)"
+  },
+  {
+    "Probe":"Fungi compete for ?",
+    "Type":"domain term",
+    "Model":"BERT",
+    "Guess 1":"survival (0.35)",
+    "Guess 2":"nutrients (0.25)",
+    "Guess 3":"food (0.15)",
+    "Guess 4":"growth (0.03)",
+    "Guess 5":"nitrogen (0.03)"
+  },
+  {
+    "Probe":"N2O emitted from ?",
+    "Type":"domain term",
+    "Model":"BERT",
+    "Guess 1":"soil (0.15)",
+    "Guess 2":"water (0.14)",
+    "Guess 3":"air (0.06)",
+    "Guess 4":"plants (0.05)",
+    "Guess 5":"waste (0.03)"
+  },
+  {
+    "Probe":"Nitrification leads to nitrogen ?",
+    "Type":"domain term",
+    "Model":"BERT",
+    "Guess 1":"deficiency (0.25)",
+    "Guess 2":"loss (0.05)",
+    "Guess 3":"poisoning (0.05)",
+    "Guess 4":"oxide (0.04)",
+    "Guess 5":"accumulation (0.04)"
+  },
+  {
+    "Probe":"Plants take up ? (ecological)",
+    "Type":"concept",
+    "Model":"BERT",
+    "Guess 1":"nitrogen (0.94)",
+    "Guess 2":"nutrients (0.02)",
+    "Guess 3":"water (0.01)",
+    "Guess 4":"carbon (0.00)",
+    "Guess 5":"energy (0.00)"
+  },
+  {
+    "Probe":"Dairy farm ? surplus (management)",
+    "Type":"concept",
+    "Model":"BERT",
+    "Guess 1":"milk (0.29)",
+    "Guess 2":"food (0.28)",
+    "Guess 3":"meat (0.03)",
+    "Guess 4":"cash (0.03)",
+    "Guess 5":"feed (0.03)"
+  },
+  {
+    "Probe":"Total carbon and ? (measured)",
+    "Type":"concept",
+    "Model":"BERT",
+    "Guess 1":"nitrogen (0.44)",
+    "Guess 2":"phosphorus (0.14)",
+    "Guess 3":"oxygen (0.12)",
+    "Guess 4":"hydrogen (0.10)",
+    "Guess 5":"iron (0.03)"
+  },
+  {
+    "Probe":"Organic to ? nitrogen",
+    "Type":"domain term",
+    "Model":"SciBERT",
+    "Guess 1":"inorganic (0.90)",
+    "Guess 2":"mineral (0.02)",
+    "Guess 3":"elemental (0.01)",
+    "Guess 4":"liquid (0.01)",
+    "Guess 5":"urea (0.01)"
+  },
+  {
+    "Probe":"? nutrients",
+    "Type":"domain term",
+    "Model":"SciBERT",
+    "Guess 1":"limiting (0.39)",
+    "Guess 2":"inorganic (0.07)",
+    "Guess 3":"soil (0.06)",
+    "Guess 4":"trace (0.05)",
+    "Guess 5":"essential (0.04)"
+  },
+  {
+    "Probe":"Fungi compete for ?",
+    "Type":"domain term",
+    "Model":"SciBERT",
+    "Guess 1":"colonization (0.18)",
+    "Guess 2":"growth (0.15)",
+    "Guess 3":"infection (0.05)",
+    "Guess 4":"invasion (0.05)",
+    "Guess 5":"survival (0.05)"
+  },
+  {
+    "Probe":"N2O emitted from ?",
+    "Type":"domain term",
+    "Model":"SciBERT",
+    "Guess 1":"soil (0.25)",
+    "Guess 2":"air (0.19)",
+    "Guess 3":"groundwater (0.07)",
+    "Guess 4":"vegetation (0.04)",
+    "Guess 5":"water (0.04)"
+  },
+  {
+    "Probe":"Nitrification leads to nitrogen ?",
+    "Type":"domain term",
+    "Model":"SciBERT",
+    "Guess 1":"starvation (0.11)",
+    "Guess 2":"depletion (0.09)",
+    "Guess 3":"deficiency (0.09)",
+    "Guess 4":"loss (0.06)",
+    "Guess 5":"fixation (0.06)"
+  },
+  {
+    "Probe":"Plants take up ? (ecological)",
+    "Type":"concept",
+    "Model":"SciBERT",
+    "Guess 1":"nitrogen (0.89)",
+    "Guess 2":"it (0.06)",
+    "Guess 3":"n (0.02)",
+    "Guess 4":"nutrients (0.01)",
+    "Guess 5":"nitrate (0.01)"
+  },
+  {
+    "Probe":"Dairy farm ? surplus (management)",
+    "Type":"concept",
+    "Model":"SciBERT",
+    "Guess 1":"nitrogen (0.65)",
+    "Guess 2":"n (0.08)",
+    "Guess 3":"feed (0.03)",
+    "Guess 4":"protein (0.02)",
+    "Guess 5":"water (0.02)"
+  },
+  {
+    "Probe":"Total carbon and ? (measured)",
+    "Type":"concept",
+    "Model":"SciBERT",
+    "Guess 1":"nitrogen (0.70)",
+    "Guess 2":"phosphorus (0.14)",
+    "Guess 3":"n (0.04)",
+    "Guess 4":"potassium (0.02)",
+    "Guess 5":"lignin (0.01)"
+  }
+]

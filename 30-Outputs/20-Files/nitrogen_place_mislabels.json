@@ -1,0 +1,98 @@
+{
+  "Proteobacteria": {
+    "count": 13,
+    "actually": "bacterial taxon"
+  },
+  "Verrucomicrobia": {
+    "count": 8,
+    "actually": "bacterial taxon"
+  },
+  "Acidobacteria": {
+    "count": 7,
+    "actually": "bacterial taxon"
+  },
+  "Actinobacteria": {
+    "count": 7,
+    "actually": "bacterial taxon"
+  },
+  "Flavobacteria": {
+    "count": 6,
+    "actually": "bacterial taxon"
+  },
+  "Gammaproteobacteria": {
+    "count": 6,
+    "actually": "bacterial taxon"
+  },
+  "Tamarix spp": {
+    "count": 6,
+    "actually": "plant taxon"
+  },
+  "Pb": {
+    "count": 6,
+    "actually": "chemical"
+  },
+  "ZnO": {
+    "count": 6,
+    "actually": "chemical"
+  },
+  "Actinosynnemataceae": {
+    "count": 6,
+    "actually": "bacterial taxon"
+  },
+  "SAR202": {
+    "count": 6,
+    "actually": "bacterial taxon"
+  },
+  "nirK": {
+    "count": 5,
+    "actually": "gene"
+  },
+  "Thaumarchaeota": {
+    "count": 4,
+    "actually": "archaeal taxon"
+  },
+  "Bradyrhizobium": {
+    "count": 3,
+    "actually": "bacterial taxon"
+  },
+  "nosZ+": {
+    "count": 3,
+    "actually": "gene"
+  },
+  "Fluvisol": {
+    "count": 3,
+    "actually": "soil type"
+  },
+  "Oryza": {
+    "count": 3,
+    "actually": "plant taxon"
+  },
+  "japonica": {
+    "count": 3,
+    "actually": "plant taxon"
+  },
+  "Ammonia": {
+    "count": 2,
+    "actually": "chemical"
+  },
+  "NS": {
+    "count": 2,
+    "actually": "gene cluster label"
+  },
+  "U.S": {
+    "count": 1,
+    "actually": "unreviewed"
+  },
+  "Karst": {
+    "count": 1,
+    "actually": "soil/landform type"
+  },
+  "Truog": {
+    "count": 1,
+    "actually": "method"
+  },
+  "Mucoromycotina": {
+    "count": 1,
+    "actually": "fungal taxon"
+  }
+}

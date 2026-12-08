@@ -1,0 +1,146 @@
+[
+  {
+    "Probe":"Organic to ? nitrogen",
+    "Type":"domain term",
+    "Source":"text1.2",
+    "Original word":"inorganic",
+    "Model":"BERT",
+    "Rank of original":1,
+    "Probability of original":0.51
+  },
+  {
+    "Probe":"? nutrients",
+    "Type":"domain term",
+    "Source":"text1.1",
+    "Original word":"limiting",
+    "Model":"BERT",
+    "Rank of original":110,
+    "Probability of original":0.001
+  },
+  {
+    "Probe":"Fungi compete for ?",
+    "Type":"domain term",
+    "Source":"text2.2 (shortened)",
+    "Original word":"nitrogen",
+    "Model":"BERT",
+    "Rank of original":5,
+    "Probability of original":0.03
+  },
+  {
+    "Probe":"N2O emitted from ?",
+    "Type":"domain term",
+    "Source":"text41.6",
+    "Original word":"fertilizer",
+    "Model":"BERT",
+    "Rank of original":"n\/a (word pieces)",
+    "Probability of original":"n\/a"
+  },
+  {
+    "Probe":"Nitrification leads to nitrogen ?",
+    "Type":"domain term",
+    "Source":"text85.2 (shortened)",
+    "Original word":"loss",
+    "Model":"BERT",
+    "Rank of original":2,
+    "Probability of original":0.055
+  },
+  {
+    "Probe":"Plants take up ? (ecological)",
+    "Type":"concept",
+    "Source":"text7.1",
+    "Original word":"nitrogen",
+    "Model":"BERT",
+    "Rank of original":1,
+    "Probability of original":0.94
+  },
+  {
+    "Probe":"Dairy farm ? surplus (management)",
+    "Type":"concept",
+    "Source":"text72.8",
+    "Original word":"nitrogen",
+    "Model":"BERT",
+    "Rank of original":99,
+    "Probability of original":0.0
+  },
+  {
+    "Probe":"Total carbon and ? (measured)",
+    "Type":"concept",
+    "Source":"text88.6",
+    "Original word":"nitrogen",
+    "Model":"BERT",
+    "Rank of original":1,
+    "Probability of original":0.439
+  },
+  {
+    "Probe":"Organic to ? nitrogen",
+    "Type":"domain term",
+    "Source":"text1.2",
+    "Original word":"inorganic",
+    "Model":"SciBERT",
+    "Rank of original":1,
+    "Probability of original":0.905
+  },
+  {
+    "Probe":"? nutrients",
+    "Type":"domain term",
+    "Source":"text1.1",
+    "Original word":"limiting",
+    "Model":"SciBERT",
+    "Rank of original":1,
+    "Probability of original":0.392
+  },
+  {
+    "Probe":"Fungi compete for ?",
+    "Type":"domain term",
+    "Source":"text2.2 (shortened)",
+    "Original word":"nitrogen",
+    "Model":"SciBERT",
+    "Rank of original":48,
+    "Probability of original":0.002
+  },
+  {
+    "Probe":"N2O emitted from ?",
+    "Type":"domain term",
+    "Source":"text41.6",
+    "Original word":"fertilizer",
+    "Model":"SciBERT",
+    "Rank of original":11,
+    "Probability of original":0.017
+  },
+  {
+    "Probe":"Nitrification leads to nitrogen ?",
+    "Type":"domain term",
+    "Source":"text85.2 (shortened)",
+    "Original word":"loss",
+    "Model":"SciBERT",
+    "Rank of original":4,
+    "Probability of original":0.064
+  },
+  {
+    "Probe":"Plants take up ? (ecological)",
+    "Type":"concept",
+    "Source":"text7.1",
+    "Original word":"nitrogen",
+    "Model":"SciBERT",
+    "Rank of original":1,
+    "Probability of original":0.885
+  },
+  {
+    "Probe":"Dairy farm ? surplus (management)",
+    "Type":"concept",
+    "Source":"text72.8",
+    "Original word":"nitrogen",
+    "Model":"SciBERT",
+    "Rank of original":1,
+    "Probability of original":0.651
+  },
+  {
+    "Probe":"Total carbon and ? (measured)",
+    "Type":"concept",
+    "Source":"text88.6",
+    "Original word":"nitrogen",
+    "Model":"SciBERT",
+    "Rank of original":1,
+    "Probability of original":0.703
+  }
+]
